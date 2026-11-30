@@ -4,7 +4,7 @@
   "updatedAt": null,
   "updated_at": null,
   "market_status": "업데이트 전",
-  "telegram_status": "Telegram 확인 2026-11-30 15:30 KST · 당일 원문 29건",
+  "telegram_status": "Telegram 확인 2026-11-30 16:00 KST · 당일 원문 29건",
   "indicators": [
     {
       "group": "국내",
@@ -313,5 +313,5 @@
       }
     ]
   },
-  "saved_at": "2026-11-30T15:30:40+09:00"
+  "saved_at": "2026-11-30T16:00:49+09:00"
 }
