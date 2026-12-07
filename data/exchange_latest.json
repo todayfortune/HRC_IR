@@ -3,48 +3,48 @@
   "rates": {
     "USD": {
       "current": {
-        "value": 1322.7,
+        "value": 1314.4,
         "source": "하나은행",
         "rateType": "매매기준율",
-        "referenceDate": "2026-12-04",
-        "announcementNumber": 342,
-        "announcementTime": "15:30:28",
-        "updatedAt": "2026-12-04T15:35:23+09:00",
+        "referenceDate": "2026-12-07",
+        "announcementNumber": 290,
+        "announcementTime": "15:30:18",
+        "updatedAt": "2026-12-07T15:35:23+09:00",
         "currency": "USD",
         "selectionPolicy": "first-at-or-after-15:30"
       },
       "previous": {
-        "value": 1321.3,
+        "value": 1321.2,
         "source": "하나은행",
         "rateType": "매매기준율",
-        "referenceDate": "2026-12-03",
-        "announcementNumber": 356,
-        "announcementTime": "15:30:14",
-        "updatedAt": "2026-12-03T15:35:27+09:00",
+        "referenceDate": "2026-12-06",
+        "announcementNumber": 891,
+        "announcementTime": "16:01:05",
+        "updatedAt": "2026-12-07T15:35:26+09:00",
         "currency": "USD",
         "selectionPolicy": "first-at-or-after-15:30"
       }
     },
     "EUR": {
       "current": {
-        "value": 1429.9,
+        "value": 1423.3,
         "source": "하나은행",
         "rateType": "매매기준율",
-        "referenceDate": "2026-12-04",
-        "announcementNumber": 342,
-        "announcementTime": "15:30:28",
-        "updatedAt": "2026-12-04T15:35:26+09:00",
+        "referenceDate": "2026-12-07",
+        "announcementNumber": 290,
+        "announcementTime": "15:30:18",
+        "updatedAt": "2026-12-07T15:35:28+09:00",
         "currency": "EUR",
         "selectionPolicy": "first-at-or-after-15:30"
       },
       "previous": {
-        "value": 1429.38,
+        "value": 1430.53,
         "source": "하나은행",
         "rateType": "매매기준율",
-        "referenceDate": "2026-12-03",
-        "announcementNumber": 356,
-        "announcementTime": "15:30:14",
-        "updatedAt": "2026-12-03T15:35:29+09:00",
+        "referenceDate": "2026-12-06",
+        "announcementNumber": 891,
+        "announcementTime": "16:01:05",
+        "updatedAt": "2026-12-07T15:35:31+09:00",
         "currency": "EUR",
         "selectionPolicy": "first-at-or-after-15:30"
       }
