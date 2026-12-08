@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-08",
+  "status": null,
+  "updatedAt": null,
+  "updated_at": null,
+  "market_status": "업데이트 전",
+  "telegram_status": "Telegram 확인 2026-12-08 09:00 KST · 당일 원문 13건",
+  "indicators": [
+    {
+      "group": "국내",
+      "name": "KOSPI"
+    },
+    {
+      "group": "국내",
+      "name": "KOSDAQ"
+    },
+    {
+      "group": "미국",
+      "name": "S&P500"
+    },
+    {
+      "group": "미국",
+      "name": "NASDAQ"
+    },
+    {
+      "group": "환율",
+      "name": "USD"
+    },
+    {
+      "group": "환율",
+      "name": "EUR"
+    }
+  ],
+  "stocks": [
+    {
+      "sector": "방산",
+      "name": "현대로템",
+      "code": "064350",
+      "highlight": true
+    },
+    {
+      "sector": "방산",
+      "name": "한화에어로",
+      "code": "012450",
+      "highlight": false
+    },
+    {
+      "sector": "방산",
+      "name": "KAI",
+      "code": "047810",
+      "highlight": false
+    },
+    {
+      "sector": "방산",
+      "name": "LIG넥스원",
+      "code": "079550",
+      "highlight": false
+    },
+    {
+      "sector": "철도",
+      "name": "다원시스",
+      "code": "068240",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대차",
+      "code": "005380",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "기아",
+      "code": "000270",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대모비스",
+      "code": "012330",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대글로비스",
+      "code": "086280",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대오토에버",
+      "code": "307950",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대위아",
+      "code": "011210",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대제철",
+      "code": "004020",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대건설",
+      "code": "000720",
+      "highlight": false
+    },
+    {
+      "sector": "반도체",
+      "name": "삼성전자",
+      "code": "005930",
+      "highlight": false
+    },
+    {
+      "sector": "반도체",
+      "name": "SK하이닉스",
+      "code": "000660",
+      "highlight": false
+    }
+  ],
+  "comments": {
+    "미국증시": "",
+    "국내증시": "",
+    "방산": "",
+    "현대로템": "",
+    "반도체": "",
+    "USD/KRW": ""
+  },
+  "telegram": {
+    "현대로템": [],
+    "방산": [],
+    "반도체": [
+      {
+        "date": "2026-12-08T08:06+09:00",
+        "channel": "신한리서치",
+        "text": "…태, 박현우, 송혜수, 김예성, 김시찬]\n\n12/8(화)\n🕗Daily IT 예습하기\n\n✅ 반도체/장비\n\n▶️ 삼성전자, 4분기에도 D램 가격 20% 올렸다… AI 인프라 투자 수요 견조 (전자신문)\nhttps://alie.kr/4511Ffj\n\n▶️ 삼성전자, SiC·GaN 전력반도체 시장 진출 '전략 수정' (ZDNET)…",
+        "link": "https://t.me/SHINHANRESEARCH/53961"
+      },
+      {
+        "date": "2026-12-08T08:01+09:00",
+        "channel": "신한리서치",
+        "text": "…ew Summary\n\n- 미국 시장은 Nvidia·Tesla 등 대형 기술주 이슈 가운데 반도체 중심 낙폭 확대. S&P500 -1.0%, NASDAQ -1.5%, Dow -0.4%, SOX -4.0%\n- NVDA(-5.7%), 中과 인수 기업 핵심 기술 美 이전 금지 합의설+재무제표 노이즈…",
+        "link": "https://t.me/SHINHANRESEARCH/53959"
+      },
+      {
+        "date": "2026-12-08T07:48+09:00",
+        "channel": "신한리서치",
+        "text": "신한 해외주식 데일리(12/8)\n\"반도체 약세 지속 속에 테슬라 급락으로 미국 지수 하락\"\n\n▶️ 특징주\n[모덴서스(+32.6%)] 삼성전자가 150억달러에 인수하기 위한 막바지 협상이 진행 중이라고 블룸버그가 보도\n\n[로블록스(+8.0%)] BofA가 투자의견을 중립에서 매수로 상향하고 목표주가를 48달러에서 80달러로 67% 상향.…",
+        "link": "https://t.me/SHINHANRESEARCH/53955"
+      }
+    ],
+    "미국증시": [
+      {
+        "date": "2026-12-08T08:06+09:00",
+        "channel": "신한리서치",
+        "text": "…태, 박현우, 송혜수, 김예성, 김시찬]\n\n12/8(화)\n🕗Daily IT 예습하기\n\n✅ 반도체/장비\n\n▶️ 삼성전자, 4분기에도 D램 가격 20% 올렸다… AI 인프라 투자 수요 견조 (전자신문)\nhttps://alie.kr/4511Ffj\n\n▶️ 삼성전자, SiC·GaN 전력반도체 시장 진출 '전략 수정' (ZDNET)…",
+        "link": "https://t.me/SHINHANRESEARCH/53961"
+      },
+      {
+        "date": "2026-12-08T08:01+09:00",
+        "channel": "신한리서치",
+        "text": "…ew Summary\n\n- 미국 시장은 Nvidia·Tesla 등 대형 기술주 이슈 가운데 반도체 중심 낙폭 확대. S&P500 -1.0%, NASDAQ -1.5%, Dow -0.4%, SOX -4.0%\n- NVDA(-5.7%), 中과 인수 기업 핵심 기술 美 이전 금지 합의설+재무제표 노이즈…",
+        "link": "https://t.me/SHINHANRESEARCH/53959"
+      },
+      {
+        "date": "2026-12-08T07:48+09:00",
+        "channel": "신한리서치",
+        "text": "신한 해외주식 데일리(12/8)\n\"반도체 약세 지속 속에 테슬라 급락으로 미국 지수 하락\"\n\n▶️ 특징주\n[모덴서스(+32.6%)] 삼성전자가 150억달러에 인수하기 위한 막바지 협상이 진행 중이라고 블룸버그가 보도\n\n[로블록스(+8.0%)] BofA가 투자의견을 중립에서 매수로 상향하고 목표주가를 48달러에서 80달러로 67% 상향.…",
+        "link": "https://t.me/SHINHANRESEARCH/53955"
+      }
+    ],
+    "국내증시": [],
+    "환율": [
+      {
+        "date": "2026-12-08T08:22+09:00",
+        "channel": "신한리서치",
+        "text": "…그래도, 춘절엔 화학 [이진명]\n\n[해외기업 분석]\n-스페이스X (SPCX.US) 513억달러 규모 GPU 금융 리스 계약 [이주은]\n\n※ 원문 확인: http://bbs2.shinhansec.com/board/message/file.pdf.do?attachmentId=355419…",
+        "link": "https://t.me/SHINHANRESEARCH/53962"
+      },
+      {
+        "date": "2026-12-08T07:53+09:00",
+        "channel": "신한리서치",
+        "text": "…Credit Monitor』\n신용분석 차주희/김상인 ☎️02-3772-2653\n\n-국고채 금리 상승, 신용 스프레드 전 섹터 축소\n-발행시장: 초우량물 중심 공급 부담 지속\n-유통시장: 투자자 전반 양호한 순매수 속 단기물 수요 집중\n-회사채 수요예측: 양호한 신용도 바탕 자금 모집 순항…",
+        "link": "https://t.me/SHINHANRESEARCH/53957"
+      },
+      {
+        "date": "2026-12-08T07:50+09:00",
+        "channel": "신한리서치",
+        "text": "…반면 부타디엔, 에틸렌, PP 각각 13, 7, 5% 상승으로 국내 합산 스프레드는 315달러 기록\n- 원가 하락이 래깅으로 반영되는 1분기에 춘절 재고축적 수요 동반 시 업황 개선 기대감 확대 전망\n\n납사가 내려간 해에만 통했다\n- 2013년 이후 납사 가격이 내려간 해는 춘절 전후 합산 스프레드가 평균 38달러 확대되며 업황 개선…",
+        "link": "https://t.me/SHINHANRESEARCH/53956"
+      }
+    ]
+  },
+  "telegram_feed": {
+    "closing": [],
+    "stock_news": [
+      {
+        "channel": "SHINHANRESEARCH",
+        "message_id": 53961,
+        "source": "신한리서치",
+        "date": "2026-12-08T08:06+09:00",
+        "excerpt": "[신한투자증권 IT팀 오강호, 김형태, 박현우, 송혜수, 김예성, 김시찬]\n\n12/8(화)\n🕗Daily IT 예습하기\n\n✅ 반도체/장비\n\n▶️ 삼성전자, 4분기에도 D램 가격 20% 올렸다… AI 인프라 투자 수요 견조 (전자신문)\nhttps://alie.kr/4511Ffj\n\n▶️ 삼성전자, SiC·GaN 전력반도체 시장 진출 '전략 수정' (ZDNET)\nhttps://alie.kr/GvqKrE7\n\n▶️ 중국, 3D 낸드 본딩 기술 수출 규제 검토…삼성·SK하이닉스의 YMTC 특허 계약에 영향 가능성 (TrendForce)\nhttps://alie.kr/2qbiNxf\n\n▶️ HBM 이은 '낸드 전쟁'…삼성 'zNAND-O' vs SK 'HBF' 격돌 (전자신문)\nhttps://alie.kr/GP63une\n\n▶️ 삼성 파운드리, 현대차 차량 칩 2나노 생산 논의 (ZDNET)\nhttps://alie.kr/HSabni0\n\n\n✅ 디스플레이\n\n▶️ OLED 시장 줄었는데 점유율은 올랐다…삼성디스플레이 매출 비중 48.6% (BETANEWS)\nhttps://alie.kr/3YGkJDz\n\n▶️ LG전자, 글로벌 완성차에 '차세대 앞유리 디스플레이' 공급 추진 (전자신문)\nhttps://alie.kr/8IzCQgl\n\n▶️ 상반기 OLED 점유율 삼성D 45.6%·LGD 22.7% 1, 2위…중소형은 BOE 2위 약진 (전자신문)…",
+        "link": "https://t.me/SHINHANRESEARCH/53961",
+        "stocks": [
+          "현대차",
+          "삼성전자",
+          "SK하이닉스"
+        ]
+      },
+      {
+        "channel": "SHINHANRESEARCH",
+        "message_id": 53955,
+        "source": "신한리서치",
+        "date": "2026-12-08T07:48+09:00",
+        "excerpt": "신한 해외주식 데일리(12/8)\n\"반도체 약세 지속 속에 테슬라 급락으로 미국 지수 하락\"\n\n▶️ 특징주\n[모덴서스(+32.6%)] 삼성전자가 150억달러에 인수하기 위한 막바지 협상이 진행 중이라고 블룸버그가 보도\n\n[로블록스(+8.0%)] BofA가 투자의견을 중립에서 매수로 상향하고 목표주가를 48달러에서 80달러로 67% 상향. 11/19 출시된 GTA6의 이용자 이탈 영향이 예상보다 제한적이고 개발자 공급 측 성장이 확대될 것으로 전망\n\n[어레이 디지털 인프라(+6.9%)] 버라이즌이 15억달러에 인수하기로 발표. 무선 사업 역량 확대 목적. 버라이즌은 브로드밴드 업체 피델리움도 약 65억달러에 인수해 39개 주로 확대\n\n[도어대시(+5.4%)] WSJ에 따르면 알파벳 자회사 윙의 드론 배송이 도어대시와 파트너십을 확대. 1년 내 휴스턴·디트로이트·캔자스시티·필라델피아에서 음식 배달 예정\n\n[쇼피파이(+3.8%)] Adobe Analytics 기준 미국 사이버먼데이 온라인 소비가 156억달러로 전년 대비 9.5% 증가\n\n[할로자임(+2.1%)] 애브비와 면역질환 약물의 피하주사 제형 개발 파트너십. 구체적인 딜 규모나 대상 약물은 공개되지 않았으나 애브비의 다수 자가면역질환 치료제의 SC 제형 개발 예상\n\n[알파벳(+0.9%)] 구글과 Mozilla, NSA 경고 후 P-256 암호화 방식에서 벗어남.…",
+        "link": "https://t.me/SHINHANRESEARCH/53955",
+        "stocks": [
+          "삼성전자"
+        ]
+      }
+    ]
+  },
+  "saved_at": "2026-12-08T09:00:48+09:00"
+}
