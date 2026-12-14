@@ -3,48 +3,48 @@
   "rates": {
     "USD": {
       "current": {
-        "value": 1327.7,
+        "value": 1322.3,
         "source": "하나은행",
         "rateType": "매매기준율",
-        "referenceDate": "2026-12-11",
-        "announcementNumber": 424,
-        "announcementTime": "15:30:14",
-        "updatedAt": "2026-12-11T15:35:25+09:00",
+        "referenceDate": "2026-12-14",
+        "announcementNumber": 324,
+        "announcementTime": "15:30:15",
+        "updatedAt": "2026-12-14T15:35:23+09:00",
         "currency": "USD",
         "selectionPolicy": "first-at-or-after-15:30"
       },
       "previous": {
-        "value": 1321.2,
+        "value": 1327.5,
         "source": "하나은행",
         "rateType": "매매기준율",
-        "referenceDate": "2026-12-10",
-        "announcementNumber": 339,
-        "announcementTime": "15:30:15",
-        "updatedAt": "2026-12-10T15:35:22+09:00",
+        "referenceDate": "2026-12-12",
+        "announcementNumber": 1306,
+        "announcementTime": "17:45:33",
+        "updatedAt": "2026-12-14T15:35:32+09:00",
         "currency": "USD",
         "selectionPolicy": "first-at-or-after-15:30"
       }
     },
     "EUR": {
       "current": {
-        "value": 1430.8,
+        "value": 1425.44,
         "source": "하나은행",
         "rateType": "매매기준율",
-        "referenceDate": "2026-12-11",
-        "announcementNumber": 424,
+        "referenceDate": "2026-12-14",
+        "announcementNumber": 324,
         "announcementTime": "15:30:15",
-        "updatedAt": "2026-12-11T15:35:27+09:00",
+        "updatedAt": "2026-12-14T15:35:34+09:00",
         "currency": "EUR",
         "selectionPolicy": "first-at-or-after-15:30"
       },
       "previous": {
-        "value": 1437.33,
+        "value": 1431.51,
         "source": "하나은행",
         "rateType": "매매기준율",
-        "referenceDate": "2026-12-10",
-        "announcementNumber": 339,
-        "announcementTime": "15:30:15",
-        "updatedAt": "2026-12-10T15:35:24+09:00",
+        "referenceDate": "2026-12-12",
+        "announcementNumber": 1306,
+        "announcementTime": "17:45:33",
+        "updatedAt": "2026-12-14T15:35:42+09:00",
         "currency": "EUR",
         "selectionPolicy": "first-at-or-after-15:30"
       }
