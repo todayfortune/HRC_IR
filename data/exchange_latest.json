@@ -3,6 +3,17 @@
   "rates": {
     "USD": {
       "current": {
+        "value": 1350.0,
+        "source": "하나은행",
+        "rateType": "매매기준율",
+        "referenceDate": "2026-12-16",
+        "announcementNumber": 654,
+        "announcementTime": "15:30:16",
+        "updatedAt": "2026-12-16T15:35:20+09:00",
+        "currency": "USD",
+        "selectionPolicy": "first-at-or-after-15:30"
+      },
+      "previous": {
         "value": 1344.4,
         "source": "하나은행",
         "rateType": "매매기준율",
@@ -12,21 +23,21 @@
         "updatedAt": "2026-12-15T15:35:25+09:00",
         "currency": "USD",
         "selectionPolicy": "first-at-or-after-15:30"
-      },
-      "previous": {
-        "value": 1322.3,
-        "source": "하나은행",
-        "rateType": "매매기준율",
-        "referenceDate": "2026-12-14",
-        "announcementNumber": 324,
-        "announcementTime": "15:30:15",
-        "updatedAt": "2026-12-14T15:35:23+09:00",
-        "currency": "USD",
-        "selectionPolicy": "first-at-or-after-15:30"
       }
     },
     "EUR": {
       "current": {
+        "value": 1449.77,
+        "source": "하나은행",
+        "rateType": "매매기준율",
+        "referenceDate": "2026-12-16",
+        "announcementNumber": 654,
+        "announcementTime": "15:30:16",
+        "updatedAt": "2026-12-16T15:35:23+09:00",
+        "currency": "EUR",
+        "selectionPolicy": "first-at-or-after-15:30"
+      },
+      "previous": {
         "value": 1442.61,
         "source": "하나은행",
         "rateType": "매매기준율",
@@ -34,17 +45,6 @@
         "announcementNumber": 438,
         "announcementTime": "15:30:22",
         "updatedAt": "2026-12-15T15:35:27+09:00",
-        "currency": "EUR",
-        "selectionPolicy": "first-at-or-after-15:30"
-      },
-      "previous": {
-        "value": 1425.44,
-        "source": "하나은행",
-        "rateType": "매매기준율",
-        "referenceDate": "2026-12-14",
-        "announcementNumber": 324,
-        "announcementTime": "15:30:15",
-        "updatedAt": "2026-12-14T15:35:34+09:00",
         "currency": "EUR",
         "selectionPolicy": "first-at-or-after-15:30"
       }
