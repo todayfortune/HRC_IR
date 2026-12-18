@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-18",
+  "status": null,
+  "updatedAt": null,
+  "updated_at": null,
+  "market_status": "업데이트 전",
+  "telegram_status": "Telegram 확인 2026-12-18 09:00 KST · 당일 원문 13건",
+  "indicators": [
+    {
+      "group": "국내",
+      "name": "KOSPI"
+    },
+    {
+      "group": "국내",
+      "name": "KOSDAQ"
+    },
+    {
+      "group": "미국",
+      "name": "S&P500"
+    },
+    {
+      "group": "미국",
+      "name": "NASDAQ"
+    },
+    {
+      "group": "환율",
+      "name": "USD"
+    },
+    {
+      "group": "환율",
+      "name": "EUR"
+    }
+  ],
+  "stocks": [
+    {
+      "sector": "방산",
+      "name": "현대로템",
+      "code": "064350",
+      "highlight": true
+    },
+    {
+      "sector": "방산",
+      "name": "한화에어로",
+      "code": "012450",
+      "highlight": false
+    },
+    {
+      "sector": "방산",
+      "name": "KAI",
+      "code": "047810",
+      "highlight": false
+    },
+    {
+      "sector": "방산",
+      "name": "LIG넥스원",
+      "code": "079550",
+      "highlight": false
+    },
+    {
+      "sector": "철도",
+      "name": "다원시스",
+      "code": "068240",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대차",
+      "code": "005380",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "기아",
+      "code": "000270",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대모비스",
+      "code": "012330",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대글로비스",
+      "code": "086280",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대오토에버",
+      "code": "307950",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대위아",
+      "code": "011210",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대제철",
+      "code": "004020",
+      "highlight": false
+    },
+    {
+      "sector": "그룹사",
+      "name": "현대건설",
+      "code": "000720",
+      "highlight": false
+    },
+    {
+      "sector": "반도체",
+      "name": "삼성전자",
+      "code": "005930",
+      "highlight": false
+    },
+    {
+      "sector": "반도체",
+      "name": "SK하이닉스",
+      "code": "000660",
+      "highlight": false
+    }
+  ],
+  "comments": {
+    "미국증시": "",
+    "국내증시": "",
+    "방산": "",
+    "현대로템": "",
+    "반도체": "",
+    "USD/KRW": ""
+  },
+  "telegram": {
+    "현대로템": [],
+    "방산": [],
+    "반도체": [
+      {
+        "date": "2026-12-18T08:01+09:00",
+        "channel": "신한리서치",
+        "text": "…Summary\n\n- 미국 시장은 Lutnick 상무장관 청문회 안도감+MU 실적 기대 속 반도체 중심 Risk-on 확산. S&P500 +3.2%, NASDAQ +4.1%, Dow +2.2%\n- 호르무즈 유조선 피격에 WTI 4.0%↑+Hammack 매파 발언 등에 10Y 5% 접근…",
+        "link": "https://t.me/SHINHANRESEARCH/54085"
+      },
+      {
+        "date": "2026-12-18T07:49+09:00",
+        "channel": "신한리서치",
+        "text": "…, 김형태, 박현우, 김예성, 김시찬]\n\n12/18(금)\n🕗Daily IT 예습하기\n\n✅ 반도체/장비\n\n▶️ 삼성, 美 테일러 반도체 팹 3곳 증설…HBM 베이스 다이 생산 추진 (아이티데일리)\nhttps://alie.kr/jcgEvu\n\n▶️ 삼성전자, 2027년 LPDDR6 채택 AI 서버가 주도 전망…고비용에 모바일 전환 더뎌 (TrendForce)…",
+        "link": "https://t.me/SHINHANRESEARCH/54081"
+      },
+      {
+        "date": "2026-12-18T07:41+09:00",
+        "channel": "미래에셋리서치",
+        "text": "글로벌 마켓 브리핑(12월 18일)\n▶️유가와 금리와 반도체주의 급등\n\n*Key Indices\n1. 미국증시 주요지수\n-다우존스 산업평균: 48,973.79/ +2.21%\n- S&P500: 7,196.60/ +3.19%\n- 나스닥 종합: 24,420.17/ +4.14%\n- 나스닥100: 27,406.29/ +4.39%…",
+        "link": "https://t.me/GLOBALMKTINSIGHT/8130"
+      }
+    ],
+    "미국증시": [
+      {
+        "date": "2026-12-18T08:01+09:00",
+        "channel": "신한리서치",
+        "text": "…Summary\n\n- 미국 시장은 Lutnick 상무장관 청문회 안도감+MU 실적 기대 속 반도체 중심 Risk-on 확산. S&P500 +3.2%, NASDAQ +4.1%, Dow +2.2%\n- 호르무즈 유조선 피격에 WTI 4.0%↑+Hammack 매파 발언 등에 10Y 5% 접근…",
+        "link": "https://t.me/SHINHANRESEARCH/54085"
+      },
+      {
+        "date": "2026-12-18T07:49+09:00",
+        "channel": "신한리서치",
+        "text": "…, 김형태, 박현우, 김예성, 김시찬]\n\n12/18(금)\n🕗Daily IT 예습하기\n\n✅ 반도체/장비\n\n▶️ 삼성, 美 테일러 반도체 팹 3곳 증설…HBM 베이스 다이 생산 추진 (아이티데일리)\nhttps://alie.kr/jcgEvu\n\n▶️ 삼성전자, 2027년 LPDDR6 채택 AI 서버가 주도 전망…고비용에 모바일 전환 더뎌 (TrendForce)…",
+        "link": "https://t.me/SHINHANRESEARCH/54081"
+      },
+      {
+        "date": "2026-12-18T07:47+09:00",
+        "channel": "신한리서치",
+        "text": "신한 해외주식 데일리(12/18)\n\"이틀 연속 기술주 강세에 나스닥 4.1% 급등\"\n\n▶️ 특징주\n[울프스피드(+36.7%)] 마이크론과 6억달러 규모 전략적 협력 발표. 마이크론 2억달러 지분 투자\n\n[어질리티 로보틱스(+23.8%)] 차세대 휴머노이드 Digit5의 다년간 주문 규모 3억달러 돌파, 잠재 고객군 30개에서 40개로 확대.…",
+        "link": "https://t.me/SHINHANRESEARCH/54080"
+      }
+    ],
+    "국내증시": [],
+    "환율": [
+      {
+        "date": "2026-12-18T08:00+09:00",
+        "channel": "신한리서치",
+        "text": "…와 강해지는 저항』\n시황 강진혁 ☎02-3772-2329\n \n- 주간 Review: AI·금리·수급 삼중고에도 KOSPI 5,000p대 사수\n- 차주 Preview: 연말 거래대금 축소 가운데 Macro 이벤트 지속\n- Market Insight: KOSPI 역배열, 약해지는 지지와 강해지는 저항…",
+        "link": "https://t.me/SHINHANRESEARCH/54084"
+      },
+      {
+        "date": "2026-12-18T07:49+09:00",
+        "channel": "신한리서치",
+        "text": "…료 (전자신문)\nhttps://alie.kr/3YGnvzC\n\n▶️ 애플, 마이크론과 85억달러 협력…미국산 D램 조달 (디일렉)\nhttps://alie.kr/2qbm0is\n\n▶️ 마이크론, 뉴욕 HBM 패키징시설에 250억달러 투자…美 공급망 강화 (블로터)\nhttps://alie.kr/GvqOTzK\n\n\n✅ 디스플레이…",
+        "link": "https://t.me/SHINHANRESEARCH/54081"
+      },
+      {
+        "date": "2026-12-18T07:47+09:00",
+        "channel": "신한리서치",
+        "text": "…강세에 나스닥 4.1% 급등\"\n\n▶️ 특징주\n[울프스피드(+36.7%)] 마이크론과 6억달러 규모 전략적 협력 발표. 마이크론 2억달러 지분 투자\n\n[어질리티 로보틱스(+23.8%)] 차세대 휴머노이드 Digit5의 다년간 주문 규모 3억달러 돌파, 잠재 고객군 30개에서 40개로 확대. 27년 상반기 초기 고객 공급 목표…",
+        "link": "https://t.me/SHINHANRESEARCH/54080"
+      }
+    ]
+  },
+  "telegram_feed": {
+    "closing": [],
+    "stock_news": [
+      {
+        "channel": "SHINHANRESEARCH",
+        "message_id": 54081,
+        "source": "신한리서치",
+        "date": "2026-12-18T07:49+09:00",
+        "excerpt": "[신한투자증권 IT팀 오강호, 김형태, 박현우, 김예성, 김시찬]\n\n12/18(금)\n🕗Daily IT 예습하기\n\n✅ 반도체/장비\n\n▶️ 삼성, 美 테일러 반도체 팹 3곳 증설…HBM 베이스 다이 생산 추진 (아이티데일리)\nhttps://alie.kr/jcgEvu\n\n▶️ 삼성전자, 2027년 LPDDR6 채택 AI 서버가 주도 전망…고비용에 모바일 전환 더뎌 (TrendForce)\nhttps://alie.kr/YhvG7K\n\n▶️ 테스, 플라즈마 건식 세정장비 '스피카' 내년 양산 공급…국내 고객사 퀄 완료 (전자신문)\nhttps://alie.kr/3YGnvzC\n\n▶️ 애플, 마이크론과 85억달러 협력…미국산 D램 조달 (디일렉)\nhttps://alie.kr/2qbm0is\n\n▶️ 마이크론, 뉴욕 HBM 패키징시설에 250억달러 투자…美 공급망 강화 (블로터)\nhttps://alie.kr/GvqOTzK\n\n\n✅ 디스플레이\n\n▶️ LGD, 올레드 위기설 불식…'스마트폰 패널' 공급 늘려 실적 방어 (블로터)\nhttps://alie.kr/1cCT90p\n\n▶️ 삼성D·LGD 위협할 中 디스플레이 공룡 탄생하나… LCD 이어 OLED도 풍전등화 (뉴데일리경제)\nhttps://alie.kr/EI71lkd\n\n▶️ 삼성·젠틀몬스터 AI 안경, 수요 호조…출하 5월로 연기 (전자신문)\nhttps://alie.kr/4514sic…",
+        "link": "https://t.me/SHINHANRESEARCH/54081",
+        "stocks": [
+          "삼성전자",
+          "SK하이닉스"
+        ]
+      },
+      {
+        "channel": "SHINHANRESEARCH",
+        "message_id": 54078,
+        "source": "신한리서치",
+        "date": "2026-12-18T07:02+09:00",
+        "excerpt": "신한 철강금속/자동차 박광래\n\n!! 신한 철강금속/자동차 텔레그램 채널 !!\n→ https://t.me/shinhan_park\n\n:: 신한 철강금속 뉴스 (261218) ::\n\n▶️ 현대제철, 美 전기로 제철소 조직 확충…현지 인력 배치 본격화\n: 현대제철은 2027년 정기 임원인사 및 조직개편을 통해 미국 루이지애나 전기로 제철소(HPLS) 내 신규 조직을 신설하고 국내 인력을 순차 배치\n: 당진제철소 인사운영팀 출신 신영철 상무가 신규 승진하며 HPLS 경영지원실장에 발탁\n: 도널슨빌에 3,000만달러를 투입해 기술훈련센터를 건설 중이며 2027년 말 개소를 목표로 현지 전문인력 양성 추진\n: HPLS는 총 58억달러가 투입되는 연산 270만톤 규모 자동차강판 전기로 일관제철소로 2029년 상업생산 목표\n\n▶️ 고로사 제선원가 3개월 연속 하락…연말 원료비 부담 완화\n: 12월 중순 제선원가 추정치는 CFR 톤당 307.5달러(MoM -0.9%, YoY -0.3%)로 9월(329.3달러) 대비 6.6% 낮아지며 4개월 만에 최저\n: 12월 중순 호주산 원료탄 계약가가 톤당 249달러(MoM -1.6%)로 하락한 영향이 주효\n: 국제 철광석 현물가는 12월 3일 92.58달러에서 16일 89.55달러로 약세이며, 중국 제철소 수익성 악화로 상승 여력 제한…",
+        "link": "https://t.me/SHINHANRESEARCH/54078",
+        "stocks": [
+          "현대제철",
+          "현대건설"
+        ]
+      },
+      {
+        "channel": "SHINHANRESEARCH",
+        "message_id": 54077,
+        "source": "신한리서치",
+        "date": "2026-12-18T07:02+09:00",
+        "excerpt": "신한 자동차/철강금속 박광래\n\n!! 신한 자동차/철강금속 텔레그램 채널 !!\n→ https://t.me/shinhan_park\n\n:: 신한 자동차 뉴스 (261218) ::\n\n▶️ 현대차 중국 사업, 장재훈 부회장이 이끈다..'로봇 손' 연구조직 신설\n: 현대차그룹이 17일 조직개편으로 중국권역본부·HMGC·기아중국을 장재훈 부회장 산하로 일원화하고 장지모 전무를 중국권역본부장에 선임\n: 중국 판매가 2016년 180만대에서 작년 21.1만대로 감소하고 아이오닉V(870대)도 부진하자 반등을 직접 지휘\n: 로보틱스랩 산하 ‘로봇핸드리서치랩’을 신설해 2028년 미국 연 3만대 생산·현장 2.5만대 이상 투입을 준비\n: 수소인프라사업실·원가혁신담당·중국 스마트차량개발실 신설 등 R&D 및 미래사업 조직도 재편\n\n▶️ 현대차그룹, 2026년 정기 임원인사 실시… 총 232명 승진·신규 선임\n: 11월 사장단 인사 포함 총 232명(사장 1명·부사장 13명·전무 39명·상무 179명) 규모로 전년(220명) 대비 12명 확대\n: 부사장·전무 승진을 39명에서 52명으로 늘렸으며 기아 김승준·장수항 및 현대차 이재규·정진환·홍기학 전무가 부사장 승진\n: 신규 임원 179명 중 48명(27%)을 R&D·품질·생산기술에서 발탁해 본원 경쟁력 강화…",
+        "link": "https://t.me/SHINHANRESEARCH/54077",
+        "stocks": [
+          "현대차",
+          "기아",
+          "현대오토에버",
+          "삼성전자"
+        ]
+      }
+    ]
+  },
+  "saved_at": "2026-12-18T09:00:40+09:00"
+}
