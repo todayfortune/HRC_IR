@@ -1,6 +1,7 @@
 # KIS refresh operation
 
-- KST 06:00 / 12:00 / 15:35 (UTC `0 21 * * *`, `0 3 * * *`, `35 6 * * *`).
+- GitHub Actions also runs the KIS and global refresh at 16:00 KST (UTC `0 7 * * *`) without initial token permission.
+- External dispatch remains at KST 06:00 / 12:00 / 15:35 (UTC `0 21 * * *`, `0 3 * * *`, `35 6 * * *`).
 - Telegram stays 09:00 / 12:00 / 15:00 / 16:00. Hana stays weekdays 15:35.
 - GitHub scheduled jobs may start late; cron is not a guaranteed execution deadline.
 

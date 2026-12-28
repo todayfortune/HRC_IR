@@ -6,6 +6,17 @@ from app.services.market.service import other_net_amount
 
 
 class DailyTests(unittest.TestCase):
+    @patch.object(daily, "_listing_page_set")
+    def test_incomplete_market_list_deduplicates_codes(self, fetch):
+        day = "2026-12-28"
+        fetch.side_effect = [(3, {"a": (10,day), "etf":None}), (3, {"a":(11,day),"b":(20,day)})]
+        result = daily.korean_cap("KOSDAQ")
+        self.assertEqual((result["count"],result["value"]), (2,31))
+        fetch.side_effect = None
+        fetch.return_value = (2, {"a":(10,day)})
+        with self.assertRaises(ValueError):
+            daily.korean_cap("KOSDAQ")
+
     def test_series_comparison_dates_and_future_filter(self):
         result = daily.series({"2025-12-30":80, "2026-11-30":100, "2026-12-24":110,
                                "2026-12-28":120,"2026-12-29":999}, date(2026,12,28))

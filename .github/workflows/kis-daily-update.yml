@@ -1,6 +1,8 @@
 name: KIS Daily Market Update
 
 on:
+  schedule:
+    - cron: "0 7 * * *"  # 16:00 Asia/Seoul
   workflow_dispatch:
     inputs:
       refresh_market:
@@ -45,7 +47,7 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Restore encrypted KIS token
-        if: inputs.refresh_market == true
+        if: github.event_name == 'schedule' || inputs.refresh_market == true
         uses: actions/cache/restore@v4
         with:
           path: ${{ runner.temp }}/kis-private/token.enc
@@ -55,7 +57,7 @@ jobs:
 
       - name: Prepare daily KIS token
         id: token
-        if: inputs.refresh_market == true
+        if: github.event_name == 'schedule' || inputs.refresh_market == true
         env:
           KIS_APP_KEY: ${{ secrets.KIS_APP_KEY }}
           KIS_APP_SECRET: ${{ secrets.KIS_APP_SECRET }}
@@ -65,14 +67,14 @@ jobs:
 
       # Save even after failed issuance so a rerun cannot retry tokenP that day.
       - name: Persist encrypted KIS token before querying
-        if: always() && inputs.refresh_market == true
+        if: always() && (github.event_name == 'schedule' || inputs.refresh_market == true)
         uses: actions/cache/save@v4
         with:
           path: ${{ runner.temp }}/kis-private/token.enc
           key: kis-private-v1-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Refresh KIS market data
-        if: inputs.refresh_market == true
+        if: github.event_name == 'schedule' || inputs.refresh_market == true
         env:
           KIS_APP_KEY: ${{ secrets.KIS_APP_KEY }}
           KIS_APP_SECRET: ${{ secrets.KIS_APP_SECRET }}
@@ -80,11 +82,11 @@ jobs:
         run: python scripts/update_market.py
 
       - name: Refresh global markets and interest rates
-        if: inputs.refresh_market == true
+        if: github.event_name == 'schedule' || inputs.refresh_market == true
         run: python scripts/update_daily.py
 
       - name: Commit refreshed public data
-        if: inputs.refresh_market == true
+        if: github.event_name == 'schedule' || inputs.refresh_market == true
         shell: bash
         run: |
           git config user.name "github-actions[bot]"

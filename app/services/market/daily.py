@@ -158,28 +158,43 @@ def hang_cap(page):
 
 
 def korean_cap(market):
-    listed, seen = {}, set()
+    # Page rankings shift during trading. Merge only this run's records by code.
+    items = {}
+    total = None
+    for size in (100, 97, 89):
+        count, batch = _listing_page_set(market, size)
+        if count != total:
+            items.clear()
+            total = count
+        items.update(batch)
+        if len(items) == total:
+            listed = [v for v in items.values() if v is not None]
+            if listed:
+                return cap(sum(v for v,_ in listed),"KRW",max(d for _,d in listed),"NAVER",count=len(listed))
+    raise ValueError(f"incomplete listings {len(items)}/{total}")
+
+
+def _listing_page_set(market, page_size):
+    batch = {}
     session = requests.Session()
     try:
         for page in range(1,61):
-            response = session.get(f"https://m.stock.naver.com/api/stocks/marketValue/{market}?page={page}&pageSize=100",timeout=15)
+            response = session.get(f"https://m.stock.naver.com/api/stocks/marketValue/{market}?page={page}&pageSize={page_size}",timeout=15)
             response.raise_for_status()
             data = response.json()
             if data["page"]!=page or not data["stocks"]:
                 raise ValueError("missing page")
             for item in data["stocks"]:
                 code = item["itemCode"]
-                seen.add(code)
+                batch[code] = None
                 if item["stockEndType"]=="stock":
-                    listed[code]=(int(item["marketValueRaw"]),item["localTradedAt"][:10])
-            if page*100>=data["totalCount"]:
+                    batch[code]=(int(item["marketValueRaw"]),item["localTradedAt"][:10])
+            if page*page_size>=data["totalCount"]:
                 break
             time.sleep(.16)
     finally:
         session.close()
-    if len(seen)!=data["totalCount"] or not listed:
-        raise ValueError(f"incomplete listings {len(seen)}/{data['totalCount']}")
-    return cap(sum(v for v,_ in listed.values()),"KRW",max(d for _,d in listed.values()),"NAVER",count=len(listed))
+    return data["totalCount"], batch
 
 
 def capitalization(name,today):

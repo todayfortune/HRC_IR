@@ -12,12 +12,19 @@ class WorkflowTests(unittest.TestCase):
         self.assertIn("allow_initial_token:", workflow)
         self.assertIn("inputs.refresh_market == true", workflow)
         self.assertIn("inputs.allow_initial_token == true", workflow)
-        self.assertNotIn("schedule:", workflow)
-        self.assertNotIn("github.event.schedule", workflow)
+        self.assertIn('cron: "0 7 * * *"', workflow)
+        enabled = "github.event_name == 'schedule' || inputs.refresh_market == true"
+        self.assertEqual(workflow.count(enabled), 6)
+        self.assertIn(f"if: always() && ({enabled})", workflow)
+        self.assertIn("inputs.allow_initial_token == true && github.run_attempt == 1", workflow)
         self.assertIn('actions/cache/restore@v4', workflow)
         self.assertIn('actions/cache/save@v4', workflow)
         self.assertIn('runner.temp', workflow)
         self.assertIn('Unexpected tracked changes remain after market commit.', workflow)
+
+    def test_local_refresh_preserves_previous_triggers(self):
+        installer = Path(__file__).resolve().parents[1] / "deploy" / "install-daily.ps1"
+        self.assertIn("'07:40','15:35','16:00','18:20'", installer.read_text(encoding="utf-8"))
 
     def test_market_script_only_saves_public_market_snapshot(self):
         script = (Path(__file__).resolve().parents[1] / "scripts" / "update_market.py").read_text(encoding="utf-8")

@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-28T15:53:54+09:00",
+  "updatedAt": "2026-12-28T16:09:10+09:00",
   "errors": [],
   "prices": {
     "홍콩 Hang Seng": {
-      "current": 22424.140625,
+      "current": 22428.310546875,
       "previous": 22697.41015625,
       "tradingDate": "2026-12-28",
       "previousTradingDate": "2026-12-24",
-      "change": -273.2695312,
-      "change_rate": -1.203968,
-      "monthChange": -478.2890625,
-      "monthRate": -2.088377,
-      "yearChange": -3206.3984375,
-      "yearRate": -12.51007,
+      "change": -269.0996094,
+      "change_rate": -1.185596,
+      "monthChange": -474.1191406,
+      "monthRate": -2.07017,
+      "yearChange": -3202.2285156,
+      "yearRate": -12.493801,
       "currency": "HKD",
       "source": "Yahoo Finance"
     },
@@ -117,14 +117,14 @@
   },
   "caps": {
     "KOSPI": {
-      "value": 4215465774873644,
+      "value": 4210970520913195,
       "currency": "KRW",
       "date": "2026-12-28",
       "source": "NAVER",
       "count": 936
     },
     "KOSDAQ": {
-      "value": 423557130787526,
+      "value": 423314178660579,
       "currency": "KRW",
       "date": "2026-12-28",
       "source": "NAVER",
@@ -144,7 +144,7 @@
       "source": "Nasdaq · 지수×제수"
     },
     "홍콩 Hang Seng": {
-      "value": 40874030000000,
+      "value": 40887570000000,
       "currency": "HKD",
       "date": "2026-12-28",
       "source": "AASTOCKS",
