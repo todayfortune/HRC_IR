@@ -6,6 +6,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 from zoneinfo import ZoneInfo
+from app.services.market.hana_exchange import CURRENCIES
 
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -41,7 +42,8 @@ class ReportService:
             "indicators": [
                 {"group":"국내","name":"KOSPI"}, {"group":"국내","name":"KOSDAQ"},
                 {"group":"미국","name":"S&P500"}, {"group":"미국","name":"NASDAQ"},
-                {"group":"환율","name":"USD"}, {"group":"환율","name":"EUR"}
+                {"group":"아시아","name":"홍콩 Hang Seng"}, {"group":"아시아","name":"일본 Nikkei225"},
+                *({"group":"환율","name":code} for code in CURRENCIES)
             ],
             "stocks": stocks,
             "comments": {"미국증시":"", "국내증시":"", "방산":"", "현대로템":"", "반도체":"", "USD/KRW":""},

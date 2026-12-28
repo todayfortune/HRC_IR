@@ -14,6 +14,7 @@ import requests
 
 HANA_RATE_URL = "https://biz.kebhana.com/foex/rate/wcfxd740_201i_01.do"
 SEOUL = ZoneInfo("Asia/Seoul")
+CURRENCIES = ("USD", "EUR", "CNY", "JPY")
 WINDOW_START = "15:30:00"
 WINDOW_END = "23:59:59"
 
@@ -109,7 +110,7 @@ def parse_hana_usd_html(html: str, reference_date: str) -> dict[str, Any]:
 
 
 def fetch_hana_usd_rate(reference_date: date, timeout: float = 30.0, currency: str = "USD") -> dict[str, Any]:
-    if currency not in ("USD", "EUR"):
+    if currency not in CURRENCIES:
         raise ValueError("Unsupported currency")
     date_text = reference_date.isoformat()
     response = requests.post(
@@ -128,16 +129,17 @@ def fetch_hana_usd_rate(reference_date: date, timeout: float = 30.0, currency: s
     result = parse_hana_usd_html(response.text, date_text)
     result["updatedAt"] = datetime.now(SEOUL).isoformat(timespec="seconds")
     result["currency"] = currency
+    result["baseUnits"] = 100 if currency == "JPY" else 1
     result["selectionPolicy"] = "first-at-or-after-15:30"
     return result
 
 
 def build_exchange_snapshot(today: date, existing: dict[str, Any], fetcher=fetch_hana_usd_rate) -> dict[str, Any]:
     rates = {}
-    for currency in ("USD", "EUR"):
+    for currency in CURRENCIES:
         old = existing.get("rates", {}).get(currency, {})
         current = old.get("current", {})
-        if current.get("referenceDate") != today.isoformat() or not current.get("selectionPolicy"):
+        if current.get("referenceDate") != today.isoformat() or current.get("selectionPolicy") != "first-at-or-after-15:30":
             current = fetcher(today, currency=currency)
         previous = old.get("previous") if current == old.get("current") else None
         if previous is None:

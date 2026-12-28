@@ -12,3 +12,4 @@ data/*.txt
 .pytest_cache/
 *.enc
 .kis-cache/
+!data/daily_latest.json

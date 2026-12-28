@@ -31,7 +31,7 @@ jobs:
       - name: Run exchange-rate tests
         run: python -m unittest tests.test_hana_exchange tests.test_static_pages -v
 
-      - name: Refresh Hana Bank USD rate
+      - name: Refresh Hana Bank USD, EUR, CNY and JPY rates
         run: python scripts/update_exchange.py
 
       - name: Commit refreshed exchange data

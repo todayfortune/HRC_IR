@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "status": "success",
-  "updatedAt": "2026-12-28T15:36:15+09:00",
-  "updated_at": "2026-12-28T15:36:15+09:00",
+  "updatedAt": "2026-12-28T15:54:09+09:00",
+  "updated_at": "2026-12-28T15:54:09+09:00",
   "market_status": "KIS 업데이트 완료",
   "indicators": [
     {
@@ -15,15 +15,20 @@
       "change": -107.34,
       "change_rate": -2.045963,
       "turnover": 127623.45,
-      "foreign": 5503.18,
-      "institution": 17003.28,
-      "personal": -21698.6,
+      "foreign": 5503.33,
+      "institution": 17012.87,
+      "other": -724.37,
+      "personal": -21791.8,
       "tradingDate": "2026-12-28",
       "flowTradingDate": "2026-12-28",
       "unit": {
         "turnover": "억원",
         "flow": "억원"
-      }
+      },
+      "monthChange": -82.08,
+      "monthRate": -1.572061,
+      "yearChange": 924.92,
+      "yearRate": 21.947857
     },
     {
       "group": "국내",
@@ -35,15 +40,20 @@
       "change": 0.47,
       "change_rate": 0.063752,
       "turnover": 64888.88,
-      "foreign": 1897.44,
-      "institution": 1734.62,
-      "personal": -3500.76,
+      "foreign": 1898.04,
+      "institution": 1735.61,
+      "other": -131.19,
+      "personal": -3502.46,
       "tradingDate": "2026-12-28",
       "flowTradingDate": "2026-12-28",
       "unit": {
         "turnover": "억원",
         "flow": "억원"
-      }
+      },
+      "monthChange": 1.15,
+      "monthRate": 0.156133,
+      "yearChange": -187.77,
+      "yearRate": -20.28915
     },
     {
       "group": "미국",
@@ -62,7 +72,11 @@
       "unit": {
         "turnover": "억원",
         "flow": "억원"
-      }
+      },
+      "monthChange": 86.2,
+      "monthRate": 1.173631,
+      "yearChange": 585.43,
+      "yearRate": 8.552041
     },
     {
       "group": "미국",
@@ -81,37 +95,35 @@
       "unit": {
         "turnover": "억원",
         "flow": "억원"
-      }
+      },
+      "monthChange": 707.94,
+      "monthRate": 2.892005,
+      "yearChange": 1945.16,
+      "yearRate": 8.369163
     },
     {
       "group": "환율",
       "name": "USD",
-      "previous": null,
       "current": null,
-      "market_cap": null,
-      "change": null,
-      "change_rate": null,
-      "turnover": null,
-      "foreign": null,
-      "institution": null,
-      "personal": null,
-      "tradingDate": null,
-      "unit": null
+      "previous": null
     },
     {
       "group": "환율",
       "name": "EUR",
-      "previous": null,
       "current": null,
-      "market_cap": null,
-      "change": null,
-      "change_rate": null,
-      "turnover": null,
-      "foreign": null,
-      "institution": null,
-      "personal": null,
-      "tradingDate": null,
-      "unit": null
+      "previous": null
+    },
+    {
+      "group": "환율",
+      "name": "CNY",
+      "current": null,
+      "previous": null
+    },
+    {
+      "group": "환율",
+      "name": "JPY",
+      "current": null,
+      "previous": null
     }
   ],
   "stocks": [
@@ -120,35 +132,49 @@
       "name": "현대로템",
       "code": "064350",
       "highlight": true,
+      "suspended": false,
+      "turnover": 158.776634,
+      "otherAmount": -2.59,
+      "foreignAmount": 6.96,
+      "institutionAmount": -12.04,
       "previous": 73000,
       "current": 70900,
       "previousTradingDate": "2026-12-24",
       "market_cap": 77382,
       "change": -2100,
       "change_rate": -2.876712,
-      "volume": 221167,
-      "foreign": null,
-      "institution": null,
-      "personal": null,
+      "volume": 221190,
+      "foreign": 9913,
+      "institution": -16952,
+      "personal": 10677,
       "tradingDate": "2026-12-28",
       "flowTradingDate": "2026-12-28",
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": 4200,
+      "monthRate": 6.296852,
+      "yearChange": -117000,
+      "yearRate": -62.267163
     },
     {
       "sector": "방산",
       "name": "한화에어로",
       "code": "012450",
       "highlight": false,
+      "suspended": false,
+      "turnover": 557.672315,
+      "otherAmount": -0.94,
+      "foreignAmount": 7.07,
+      "institutionAmount": 48.26,
       "previous": 737000,
       "current": 735000,
       "previousTradingDate": "2026-12-24",
       "market_cap": 378991,
       "change": -2000,
       "change_rate": -0.27137,
-      "volume": 75770,
+      "volume": 75777,
       "foreign": 940,
       "institution": 6552,
       "personal": -7363,
@@ -157,20 +183,29 @@
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": 56000,
+      "monthRate": 8.247423,
+      "yearChange": -206000,
+      "yearRate": -21.891605
     },
     {
       "sector": "방산",
       "name": "KAI",
       "code": "047810",
       "highlight": false,
+      "suspended": false,
+      "turnover": 190.6538255,
+      "otherAmount": -4.05,
+      "foreignAmount": 9.01,
+      "institutionAmount": 33.32,
       "previous": 108300,
       "current": 106400,
       "previousTradingDate": "2026-12-24",
       "market_cap": 103714,
       "change": -1900,
       "change_rate": -1.754386,
-      "volume": 177011,
+      "volume": 177023,
       "foreign": 8551,
       "institution": 30549,
       "personal": -35355,
@@ -179,35 +214,53 @@
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": 1400,
+      "monthRate": 1.333333,
+      "yearChange": -8000,
+      "yearRate": -6.993007
     },
     {
       "sector": "방산",
       "name": "LIG넥스원",
       "code": "079550",
       "highlight": false,
+      "suspended": false,
+      "turnover": 334.5845,
+      "otherAmount": -0.38,
+      "foreignAmount": 15.98,
+      "institutionAmount": 36.64,
       "previous": 430500,
       "current": 429000,
       "previousTradingDate": "2026-12-24",
       "market_cap": 94380,
       "change": -1500,
       "change_rate": -0.348432,
-      "volume": 76674,
-      "foreign": null,
-      "institution": null,
-      "personal": null,
+      "volume": 76675,
+      "foreign": 3703,
+      "institution": 8297,
+      "personal": -11911,
       "tradingDate": "2026-12-28",
       "flowTradingDate": "2026-12-28",
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": -8500,
+      "monthRate": -1.942857,
+      "yearChange": 8000,
+      "yearRate": 1.900238
     },
     {
       "sector": "철도",
       "name": "다원시스",
       "code": "068240",
       "highlight": false,
+      "suspended": false,
+      "turnover": 0.0,
+      "otherAmount": null,
+      "foreignAmount": null,
+      "institutionAmount": null,
       "previous": 2530,
       "current": 2530,
       "previousTradingDate": "2026-12-24",
@@ -223,20 +276,29 @@
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": 0,
+      "monthRate": 0.0,
+      "yearChange": 110,
+      "yearRate": 4.545455
     },
     {
       "sector": "그룹사",
       "name": "현대차",
       "code": "005380",
       "highlight": false,
+      "suspended": false,
+      "turnover": 2737.052425,
+      "otherAmount": -30.97,
+      "foreignAmount": -60.77,
+      "institutionAmount": 213.33,
       "previous": 326500,
       "current": 311000,
       "previousTradingDate": "2026-12-24",
       "market_cap": 632781,
       "change": -15500,
       "change_rate": -4.74732,
-      "volume": 878659,
+      "volume": 878816,
       "foreign": -19725,
       "institution": 69119,
       "personal": -39337,
@@ -245,20 +307,29 @@
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": 29000,
+      "monthRate": 10.283688,
+      "yearChange": 14500,
+      "yearRate": 4.890388
     },
     {
       "sector": "그룹사",
       "name": "기아",
       "code": "000270",
       "highlight": false,
+      "suspended": false,
+      "turnover": 556.9786625,
+      "otherAmount": -16.24,
+      "foreignAmount": 62.47,
+      "institutionAmount": -0.72,
       "previous": 111500,
       "current": 108900,
       "previousTradingDate": "2026-12-24",
       "market_cap": 425160,
       "change": -2600,
       "change_rate": -2.331839,
-      "volume": 509231,
+      "volume": 509366,
       "foreign": 57111,
       "institution": -776,
       "personal": -41568,
@@ -267,20 +338,29 @@
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": 9900,
+      "monthRate": 10.0,
+      "yearChange": -12900,
+      "yearRate": -10.591133
     },
     {
       "sector": "그룹사",
       "name": "현대모비스",
       "code": "012330",
       "highlight": false,
+      "suspended": false,
+      "turnover": 1329.471795,
+      "otherAmount": 2.85,
+      "foreignAmount": -3.06,
+      "institutionAmount": 29.15,
       "previous": 460500,
       "current": 450500,
       "previousTradingDate": "2026-12-24",
       "market_cap": 404642,
       "change": -10000,
       "change_rate": -2.171553,
-      "volume": 294087,
+      "volume": 294110,
       "foreign": -380,
       "institution": 6565,
       "personal": -6803,
@@ -289,20 +369,29 @@
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": 93500,
+      "monthRate": 26.190476,
+      "yearChange": 77500,
+      "yearRate": 20.77748
     },
     {
       "sector": "그룹사",
       "name": "현대글로비스",
       "code": "086280",
       "highlight": false,
+      "suspended": false,
+      "turnover": 400.3600275,
+      "otherAmount": -2.52,
+      "foreignAmount": 35.16,
+      "institutionAmount": -52.26,
       "previous": 235000,
       "current": 223500,
       "previousTradingDate": "2026-12-24",
       "market_cap": 167625,
       "change": -11500,
       "change_rate": -4.893617,
-      "volume": 178712,
+      "volume": 178728,
       "foreign": 15794,
       "institution": -23493,
       "personal": 8817,
@@ -311,42 +400,60 @@
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": 12000,
+      "monthRate": 5.673759,
+      "yearChange": 42900,
+      "yearRate": 23.754153
     },
     {
       "sector": "그룹사",
       "name": "현대오토에버",
       "code": "307950",
       "highlight": false,
+      "suspended": false,
+      "turnover": 504.052095,
+      "otherAmount": -0.26,
+      "foreignAmount": -81.99,
+      "institutionAmount": -8.14,
       "previous": 500000,
       "current": 480000,
       "previousTradingDate": "2026-12-24",
       "market_cap": 131635,
       "change": -20000,
       "change_rate": -4.0,
-      "volume": 103734,
-      "foreign": null,
-      "institution": null,
-      "personal": null,
+      "volume": 103748,
+      "foreign": -16874,
+      "institution": -1737,
+      "personal": 18665,
       "tradingDate": "2026-12-28",
       "flowTradingDate": "2026-12-28",
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": 91500,
+      "monthRate": 23.552124,
+      "yearChange": 148000,
+      "yearRate": 44.578313
     },
     {
       "sector": "그룹사",
       "name": "현대위아",
       "code": "011210",
       "highlight": false,
+      "suspended": false,
+      "turnover": 38.1073745,
+      "otherAmount": -0.13,
+      "foreignAmount": 1.58,
+      "institutionAmount": -2.34,
       "previous": 55000,
       "current": 54000,
       "previousTradingDate": "2026-12-24",
       "market_cap": 14685,
       "change": -1000,
       "change_rate": -1.818182,
-      "volume": 70346,
+      "volume": 70347,
       "foreign": 2914,
       "institution": -4312,
       "personal": 1647,
@@ -355,20 +462,29 @@
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": 3700,
+      "monthRate": 7.355865,
+      "yearChange": -21700,
+      "yearRate": -28.665786
     },
     {
       "sector": "그룹사",
       "name": "현대제철",
       "code": "004020",
       "highlight": false,
+      "suspended": false,
+      "turnover": 146.555816,
+      "otherAmount": -6.43,
+      "foreignAmount": 35.75,
+      "institutionAmount": 30.72,
       "previous": 31600,
       "current": 31600,
       "previousTradingDate": "2026-12-24",
       "market_cap": 42169,
       "change": 0,
       "change_rate": 0.0,
-      "volume": 462989,
+      "volume": 463028,
       "foreign": 112788,
       "institution": 96959,
       "personal": -189584,
@@ -377,20 +493,29 @@
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": 4150,
+      "monthRate": 15.118397,
+      "yearChange": 550,
+      "yearRate": 1.771337
     },
     {
       "sector": "그룹사",
       "name": "현대건설",
       "code": "000720",
       "highlight": false,
+      "suspended": false,
+      "turnover": 306.0618815,
+      "otherAmount": -3.71,
+      "foreignAmount": 45.76,
+      "institutionAmount": 16.21,
       "previous": 90500,
       "current": 88000,
       "previousTradingDate": "2026-12-24",
       "market_cap": 97993,
       "change": -2500,
       "change_rate": -2.762431,
-      "volume": 346110,
+      "volume": 346141,
       "foreign": 51823,
       "institution": 18228,
       "personal": -65875,
@@ -399,20 +524,29 @@
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": 12400,
+      "monthRate": 16.402116,
+      "yearChange": 17900,
+      "yearRate": 25.53495
     },
     {
       "sector": "반도체",
       "name": "삼성전자",
       "code": "005930",
       "highlight": false,
+      "suspended": false,
+      "turnover": 31531.4448515,
+      "otherAmount": -37.42,
+      "foreignAmount": 1273.95,
+      "institutionAmount": 5832.13,
       "previous": 183700,
       "current": 178700,
       "previousTradingDate": "2026-12-24",
       "market_cap": 10447300,
       "change": -5000,
       "change_rate": -2.721829,
-      "volume": 17499282,
+      "volume": 17510871,
       "foreign": 714144,
       "institution": 3230526,
       "personal": -3922562,
@@ -421,20 +555,29 @@
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": -13000,
+      "monthRate": -6.781429,
+      "yearChange": 58800,
+      "yearRate": 49.040867
     },
     {
       "sector": "반도체",
       "name": "SK하이닉스",
       "code": "000660",
       "highlight": false,
+      "suspended": false,
+      "turnover": 29446.97576,
+      "otherAmount": -569.5,
+      "foreignAmount": 4582.63,
+      "institutionAmount": 6864.93,
       "previous": 1178000,
       "current": 1134000,
       "previousTradingDate": "2026-12-24",
       "market_cap": 8015102,
       "change": -44000,
       "change_rate": -3.735144,
-      "volume": 2579200,
+      "volume": 2580730,
       "foreign": 403516,
       "institution": 601472,
       "personal": -954888,
@@ -443,7 +586,11 @@
       "unit": {
         "volume": "주",
         "flow": "주"
-      }
+      },
+      "monthChange": -103000,
+      "monthRate": -8.326597,
+      "yearChange": 483000,
+      "yearRate": 74.193548
     }
   ]
 }

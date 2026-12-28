@@ -48,15 +48,23 @@ class HanaExchangeTests(unittest.TestCase):
         html = self.html.replace("15:30:", "14:30:").replace("15:31:", "14:31:")
         self.assertEqual(parse_hana_usd_html(html, "2026-09-23")["announcementTime"], "15:33:34")
 
-    def test_both_currencies_previous_date_and_freeze(self):
+    def test_four_currencies_previous_date_and_freeze(self):
         def fetch(day, currency):
             if day == date(2026, 9, 27):
                 raise NoAnnouncementError()
             return {"referenceDate": day.isoformat(), "value": 1358.4 if currency == "USD" else 1590.0, "selectionPolicy": "first-at-or-after-15:30"}
         result = build_exchange_snapshot(date(2026, 9, 28), {}, fetch)
+        self.assertEqual(set(result["rates"]), {"USD","EUR","JPY","CNY"})
         self.assertEqual(result["rates"]["EUR"]["previous"]["referenceDate"], "2026-09-26")
         never = Mock(side_effect=AssertionError("Fixed rates must not be fetched again"))
         self.assertEqual(build_exchange_snapshot(date(2026, 9, 28), result, never), result)
+
+    @patch("app.services.market.hana_exchange.requests.post")
+    def test_jpy_keeps_bank_units(self, post):
+        post.return_value.text = self.html
+        result = fetch_hana_usd_rate(date(2026,9,23), currency="JPY")
+        self.assertEqual(post.call_args.kwargs["data"]["curCd"], "JPY")
+        self.assertEqual(result["baseUnits"], 100)
 
     def test_html_structure_change_fails(self):
         with self.assertRaisesRegex(HanaRateError, "환율 표 헤더"):

@@ -2,10 +2,11 @@ from __future__ import annotations
 
 import time
 from copy import deepcopy
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from typing import Any
 from zoneinfo import ZoneInfo
 
+from .hana_exchange import CURRENCIES
 from integrations.env import load_env, require_env
 from integrations.kis import KisReadOnlyClient
 
@@ -33,6 +34,15 @@ def million_krw_to_eok(value: Any) -> float | None:
     """KIS *_tr_pbmn and index acml_tr_pbmn fields are in KRW millions."""
     raw = number(value)
     return round(raw / 100, 2) if raw is not None else None
+
+
+def other_net_amount(investor):
+    direct = million_krw_to_eok(investor.get("etc_ntby_tr_pbmn"))
+    if direct is not None:
+        return direct
+    flows = [number(investor.get(k+"_ntby_tr_pbmn")) for k in ("prsn","frgn","orgn")]
+    # For each trade, the buyer and seller offset. KIS rounds to KRW millions.
+    return round(-sum(flows)/100,2) if None not in flows else None
 
 
 def dated_prices(rows, field, end):
@@ -64,6 +74,30 @@ def domestic_stock_session_values(raw, latest, prior, today, regular_close=None)
     return current, previous, volume, trading_date
 
 
+def period_changes(row, history, field, fetch_history):
+    """Compare with the last available close before each calendar boundary."""
+    if not row.get("tradingDate") or not row.get("current"):
+        return
+    day = date.fromisoformat(row["tradingDate"])
+    for key, boundary in (("month", day.replace(day=1)), ("year", day.replace(day=1, month=1))):
+        start = (boundary - timedelta(days=16)).strftime("%Y%m%d")
+        end = (boundary - timedelta(days=1)).strftime("%Y%m%d")
+        try:
+            candidates = [item for item in history if start <= item.get("stck_bsop_date", "") <= end]
+            if not candidates:
+                time.sleep(0.12)
+                candidates = fetch_history(start, end)
+            prices = {item["stck_bsop_date"]: number(item.get(field)) for item in candidates
+                      if start <= item.get("stck_bsop_date", "") <= end and (number(item.get(field)) or 0) > 0}
+            if prices:
+                base = prices[max(prices)]
+                row[key+"Change"] = round(row["current"] - base, 6)
+                row[key+"Rate"] = round((row["current"] / base - 1) * 100, 6)
+        except (RuntimeError, ValueError, OSError):
+            # A missing comparison must not invalidate a valid daily quote.
+            continue
+
+
 class MarketService:
     """Read-only KIS market-data collector. No trading endpoints exist here."""
 
@@ -81,11 +115,12 @@ class MarketService:
         today = now.date()
         # Before the opening, ignore today's placeholder daily rows.
         price_end = (today - timedelta(days=1) if now.hour < 9 else today).strftime('%Y%m%d')
-        price_start = (today - timedelta(days=40)).strftime('%Y%m%d')
+        price_start = (today - timedelta(days=55)).strftime('%Y%m%d')
         for group, name, code, market_code in (("국내","KOSPI","0001","KSP"), ("국내","KOSDAQ","1001","KSQ")):
             try:
                 raw = self.client.get_domestic_index(code)
-                latest, prior = dated_prices(self.client.get_domestic_daily(code, price_start, price_end, index=True), 'bstp_nmix_prpr', price_end)
+                history = self.client.get_domestic_daily(code, price_start, price_end, index=True)
+                latest, prior = dated_prices(history, 'bstp_nmix_prpr', price_end)
                 current = number(latest.get("bstp_nmix_prpr"))
                 if current in (None, 0):
                     raise RuntimeError("KIS가 유효한 현재값을 반환하지 않았습니다.")
@@ -102,11 +137,14 @@ class MarketService:
                     "turnover":million_krw_to_eok(latest.get("acml_tr_pbmn")),
                     "foreign":million_krw_to_eok(investor.get("frgn_ntby_tr_pbmn")),
                     "institution":million_krw_to_eok(investor.get("orgn_ntby_tr_pbmn")),
+                    "other":million_krw_to_eok(investor.get("etc_ntby_tr_pbmn")),
                     "personal":million_krw_to_eok(investor.get("prsn_ntby_tr_pbmn")),
                     "tradingDate":trading_date,
                     "flowTradingDate":iso_date(investor.get('stck_bsop_date')),
                     "unit":{"turnover":"억원","flow":"억원"}
                 })
+                period_changes(indicators[-1], history, "bstp_nmix_prpr",
+                               lambda a,b: self.client.get_domestic_daily(code,a,b,index=True))
             except Exception:
                 errors.append(name)
 
@@ -126,27 +164,21 @@ class MarketService:
                     "tradingDate":iso_date(raw.get("stck_bsop_date")),
                     "previousTradingDate":iso_date(raw.get('previousTradingDate')),
                     "unit":{"turnover":"억원","flow":"억원"}})
+                period_changes(indicators[-1], [], "ovrs_nmix_prpr",
+                               lambda a,b: [self.client.get_global_chart(market_code,item_code,a,b)])
             except Exception as exc:
                 errors.append(f"{name} ({exc})")
-        # USD/KRW is maintained independently by the Hana Bank 15:35 KST workflow.
-        # Keep a schema placeholder here so a KIS refresh can never overwrite it.
-        indicators.append({
-            "group":"환율","name":"USD","previous":None,"current":None,"market_cap":None,
-            "change":None,"change_rate":None,"turnover":None,"foreign":None,"institution":None,
-            "personal":None,"tradingDate":None,"unit":None
-        })
-        indicators.append({
-            "group":"환율","name":"EUR","previous":None,"current":None,"market_cap":None,
-            "change":None,"change_rate":None,"turnover":None,"foreign":None,"institution":None,
-            "personal":None,"tradingDate":None,"unit":None
-        })
+        # Hana rates are loaded independently from exchange_latest.json.
+        indicators.extend({"group":"환율", "name":code, "current":None, "previous":None}
+                          for code in CURRENCIES)
 
         stocks: list[dict[str, Any]] = []
         for configured in report["stocks"]:
             row = {key: configured.get(key) for key in ("sector","name","code","highlight")}
             try:
                 raw = self.client.get_domestic_quote_raw(row["code"])
-                latest, prior = dated_prices(self.client.get_domestic_daily(row['code'], price_start, price_end), 'stck_clpr', price_end)
+                history = self.client.get_domestic_daily(row['code'], price_start, price_end)
+                latest, prior = dated_prices(history, 'stck_clpr', price_end)
                 regular_close = None
                 if now.hour > 15 or (now.hour == 15 and now.minute >= 30):
                     try:
@@ -163,7 +195,13 @@ class MarketService:
                 foreign = number(investor.get("frgn_ntby_qty"))
                 institution = number(investor.get("orgn_ntby_qty"))
                 personal = number(investor.get("prsn_ntby_qty"))
+                amount = number(latest.get("acml_tr_pbmn"))
                 row.update({
+                    "suspended":raw.get("temp_stop_yn") == "Y" or raw.get("trht_yn") == "Y",
+                    "turnover": amount / 100_000_000 if amount is not None else None,
+                    "otherAmount":other_net_amount(investor),
+                    "foreignAmount": million_krw_to_eok(investor.get("frgn_ntby_tr_pbmn")),
+                    "institutionAmount": million_krw_to_eok(investor.get("orgn_ntby_tr_pbmn")),
                     "previous": previous, "current":current, "previousTradingDate":iso_date(prior['stck_bsop_date']),
                     "market_cap": number(raw.get("hts_avls")), "change":change,
                     "change_rate":round(change / previous * 100, 6), "volume":volume,
@@ -172,6 +210,8 @@ class MarketService:
                     "flowTradingDate":iso_date(investor.get("stck_bsop_date")),
                     "unit":{"volume":"주","flow":"주"}
                 })
+                period_changes(row, history, "stck_clpr",
+                               lambda a,b: self.client.get_domestic_daily(row["code"],a,b))
             except Exception:
                 errors.append(row["name"])
             stocks.append(row)

@@ -37,6 +37,9 @@ jobs:
           cp -R web/. _site/
           find data -maxdepth 1 -type f -name '*.json' -exec cp {} _site/data/ \;
           touch _site/.nojekyll
+          test -f _site/data/daily_latest.json
+          test -f _site/tables.js
+          test -f _site/reference.json
           test -f _site/index.html
           test -f _site/app.js
           test -f _site/styles.css

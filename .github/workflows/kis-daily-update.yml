@@ -79,13 +79,17 @@ jobs:
           KIS_TOKEN_CACHE_PATH: ${{ runner.temp }}/kis-private/token.enc
         run: python scripts/update_market.py
 
+      - name: Refresh global markets and interest rates
+        if: inputs.refresh_market == true
+        run: python scripts/update_daily.py
+
       - name: Commit refreshed public data
         if: inputs.refresh_market == true
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f data/market_latest.json
+          git add -f data/market_latest.json data/daily_latest.json
           if git diff --cached --quiet; then
             echo "No market data changes to commit."
           else

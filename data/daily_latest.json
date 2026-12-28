@@ -1,0 +1,254 @@
+{
+  "updatedAt": "2026-12-28T15:53:54+09:00",
+  "errors": [],
+  "prices": {
+    "홍콩 Hang Seng": {
+      "current": 22424.140625,
+      "previous": 22697.41015625,
+      "tradingDate": "2026-12-28",
+      "previousTradingDate": "2026-12-24",
+      "change": -273.2695312,
+      "change_rate": -1.203968,
+      "monthChange": -478.2890625,
+      "monthRate": -2.088377,
+      "yearChange": -3206.3984375,
+      "yearRate": -12.51007,
+      "currency": "HKD",
+      "source": "Yahoo Finance"
+    },
+    "일본 Nikkei225": {
+      "current": 59947.26953125,
+      "previous": 60245.0390625,
+      "tradingDate": "2026-12-28",
+      "previousTradingDate": "2026-12-25",
+      "change": -297.7695312,
+      "change_rate": -0.494264,
+      "monthChange": -123.4804688,
+      "monthRate": -0.205558,
+      "yearChange": 9607.7890625,
+      "yearRate": 19.085992,
+      "currency": "JPY",
+      "source": "Yahoo Finance"
+    },
+    "제너럴다이내믹스": {
+      "current": 381.32000732421875,
+      "previous": 379.1700134277344,
+      "tradingDate": "2026-12-24",
+      "previousTradingDate": "2026-12-23",
+      "change": 2.1499939,
+      "change_rate": 0.567026,
+      "monthChange": 18.2400208,
+      "monthRate": 5.023692,
+      "yearChange": 44.6600037,
+      "yearRate": 13.26561,
+      "currency": "USD",
+      "source": "Yahoo Finance"
+    },
+    "Rheinmetall": {
+      "current": 824.2999877929688,
+      "previous": 796.0,
+      "tradingDate": "2026-12-23",
+      "previousTradingDate": "2026-12-22",
+      "change": 28.2999878,
+      "change_rate": 3.555275,
+      "monthChange": 49.8999634,
+      "monthRate": 6.443693,
+      "yearChange": -736.7000122,
+      "yearRate": -47.194107,
+      "currency": "EUR",
+      "source": "Yahoo Finance"
+    },
+    "BAE Systems": {
+      "current": 2163.0,
+      "previous": 2159.0,
+      "tradingDate": "2026-12-24",
+      "previousTradingDate": "2026-12-23",
+      "change": 4.0,
+      "change_rate": 0.185271,
+      "monthChange": 238.0,
+      "monthRate": 12.363636,
+      "yearChange": 449.0,
+      "yearRate": 26.196033,
+      "currency": "GBp",
+      "source": "Yahoo Finance"
+    },
+    "Alstom": {
+      "current": 9.336000442504883,
+      "previous": 9.168000221252441,
+      "tradingDate": "2026-12-24",
+      "previousTradingDate": "2026-12-23",
+      "change": 0.1680002,
+      "change_rate": 1.832463,
+      "monthChange": 0.5160007,
+      "monthRate": 5.850349,
+      "yearChange": -15.8339996,
+      "yearRate": -62.908222,
+      "currency": "EUR",
+      "source": "Yahoo Finance"
+    },
+    "Stadler": {
+      "current": 31.739999771118164,
+      "previous": 31.3799991607666,
+      "tradingDate": "2026-12-23",
+      "previousTradingDate": "2026-12-22",
+      "change": 0.3600006,
+      "change_rate": 1.14723,
+      "monthChange": 1.2399998,
+      "monthRate": 4.065573,
+      "yearChange": 11.539999,
+      "yearRate": 57.128706,
+      "currency": "CHF",
+      "source": "Yahoo Finance"
+    },
+    "CAF": {
+      "current": 73.0999984741211,
+      "previous": 71.9000015258789,
+      "tradingDate": "2026-12-24",
+      "previousTradingDate": "2026-12-23",
+      "change": 1.1999969,
+      "change_rate": 1.66898,
+      "monthChange": 5.0999985,
+      "monthRate": 7.499998,
+      "yearChange": 14.1999969,
+      "yearRate": 24.108653,
+      "currency": "EUR",
+      "source": "Yahoo Finance"
+    }
+  },
+  "caps": {
+    "KOSPI": {
+      "value": 4215465774873644,
+      "currency": "KRW",
+      "date": "2026-12-28",
+      "source": "NAVER",
+      "count": 936
+    },
+    "KOSDAQ": {
+      "value": 423557130787526,
+      "currency": "KRW",
+      "date": "2026-12-28",
+      "source": "NAVER",
+      "count": 1841
+    },
+    "S&P500": {
+      "value": 67836000000000,
+      "currency": "USD",
+      "date": "2026-12-28",
+      "source": "Slickcharts",
+      "retrieved": true
+    },
+    "NASDAQ": {
+      "value": 45066651852507,
+      "currency": "USD",
+      "date": "2026-12-24",
+      "source": "Nasdaq · 지수×제수"
+    },
+    "홍콩 Hang Seng": {
+      "value": 40874030000000,
+      "currency": "HKD",
+      "date": "2026-12-28",
+      "source": "AASTOCKS",
+      "count": 95
+    },
+    "일본 Nikkei225": {
+      "value": 998110000000000,
+      "currency": "JPY",
+      "date": "2026-12-25",
+      "source": "Nikkei"
+    },
+    "제너럴다이내믹스": {
+      "value": 102890000000,
+      "currency": "USD",
+      "date": "2026-12-24",
+      "source": "Stock Analysis"
+    },
+    "Rheinmetall": {
+      "value": 38470000000,
+      "currency": "EUR",
+      "date": "2026-12-23",
+      "source": "Stock Analysis"
+    },
+    "BAE Systems": {
+      "value": 61180000000,
+      "currency": "GBP",
+      "date": "2026-12-24",
+      "source": "Stock Analysis"
+    },
+    "Alstom": {
+      "value": 4320000000,
+      "currency": "EUR",
+      "date": "2026-12-24",
+      "source": "Stock Analysis"
+    },
+    "Stadler": {
+      "value": 3170000000,
+      "currency": "CHF",
+      "date": "2026-12-23",
+      "source": "Stock Analysis"
+    },
+    "CAF": {
+      "value": 2500000000,
+      "currency": "EUR",
+      "date": "2026-12-24",
+      "source": "Stock Analysis"
+    }
+  },
+  "rates": {
+    "SOFR (6M)": {
+      "current": 4.54216,
+      "previous": 4.53624,
+      "tradingDate": "2026-12-24",
+      "previousTradingDate": "2026-12-23",
+      "change": 0.00592,
+      "change_rate": 0.130505,
+      "source": "Global-Rates · CME Term",
+      "history": {
+        "2026-12-24": 4.54216,
+        "2026-12-23": 4.53624,
+        "2026-12-22": 4.51853,
+        "2026-12-21": 4.51267,
+        "2026-12-18": 4.50412
+      }
+    },
+    "Euribor (6M)": {
+      "current": 3.17,
+      "previous": 3.156,
+      "tradingDate": "2026-12-24",
+      "previousTradingDate": "2026-12-23",
+      "change": 0.014,
+      "change_rate": 0.443599,
+      "source": "Euribor-rates.eu",
+      "history": {
+        "2026-12-24": 3.17,
+        "2026-12-23": 3.156,
+        "2026-12-22": 3.162,
+        "2026-12-21": 3.169,
+        "2026-12-18": 3.171,
+        "2026-12-17": 3.159,
+        "2026-12-16": 3.147,
+        "2026-12-15": 3.13,
+        "2026-12-14": 3.13,
+        "2026-12-11": 3.131
+      }
+    },
+    "AA 회사채 (3M)": {
+      "current": 3.93,
+      "previous": 3.95,
+      "tradingDate": "2026-12-24",
+      "previousTradingDate": "2026-12-23",
+      "change": -0.02,
+      "change_rate": -0.506329,
+      "monthChange": -0.02,
+      "monthRate": -0.506329,
+      "yearChange": 0.91,
+      "yearRate": 30.13245,
+      "source": "한국신용평가 · KIS자산평가",
+      "history": {
+        "2026-12-24": 3.93,
+        "2026-12-23": 3.95,
+        "2026-11-30": 3.95,
+        "2025-12-31": 3.02
+      }
+    }
+  }
+}

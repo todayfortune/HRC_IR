@@ -6,7 +6,7 @@ from unittest.mock import patch
 
 from datetime import date
 
-from app.services.market.service import MarketService, dated_prices, domestic_stock_session_values
+from app.services.market.service import MarketService, period_changes, dated_prices, domestic_stock_session_values
 
 
 class FakeKisClient:
@@ -110,9 +110,17 @@ class MarketUpdateTests(unittest.TestCase):
         self.assertEqual(updated["indicators"][0]["personal"], -14543.11)
         self.assertEqual(updated["indicators"][0]["tradingDate"], "2026-09-23")
         self.assertIsNone(updated["indicators"][2]["turnover"])
-        self.assertEqual(client.global_codes, ["SPX", "COMP"])
+        self.assertEqual(client.global_codes, [code for code in ("SPX", "COMP") for _ in range(3)])
         usd = next(row for row in updated["indicators"] if row["name"] == "USD")
         self.assertIsNone(usd["current"])
+
+    def test_month_year_use_last_close_before_each_boundary(self):
+        row = {"tradingDate":"2026-12-28", "current":120}
+        history = [{"stck_bsop_date":day,"close":value} for day,value in
+                   [("20261201",105),("20261130",100),("20261127",95)]]
+        period_changes(row, history, "close", lambda start,end: [{"stck_bsop_date":"20251230","close":80}])
+        self.assertEqual((row["monthChange"],row["monthRate"]), (20,20))
+        self.assertEqual((row["yearChange"],row["yearRate"]), (40,50))
 
     def test_auth_failure_does_not_mutate_existing_report(self):
         before = copy.deepcopy(self.report)

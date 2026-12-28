@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 import json
 import mimetypes
 from http import HTTPStatus
@@ -44,8 +45,15 @@ class Handler(BaseHTTPRequestHandler):
                 self._json({"ok": False, "error": str(exc)}, HTTPStatus.BAD_REQUEST)
             return
         requested = "index.html" if parsed.path in ("", "/") else parsed.path.lstrip("/")
-        target = (WEB_DIR / requested).resolve()
-        if WEB_DIR.resolve() not in target.parents and target != WEB_DIR.resolve():
+        if requested.startswith("data/"):
+            name = requested[5:]
+            if name not in ("market_latest.json", "exchange_latest.json", "daily_latest.json") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", name):
+                self.send_error(HTTPStatus.NOT_FOUND)
+                return
+            target = ROOT / "data" / name
+        else:
+            target = (WEB_DIR / requested).resolve()
+        if not requested.startswith("data/") and WEB_DIR.resolve() not in target.parents and target != WEB_DIR.resolve():
             self.send_error(HTTPStatus.NOT_FOUND)
             return
         if not target.is_file():
