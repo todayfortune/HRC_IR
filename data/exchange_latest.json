@@ -3,6 +3,18 @@
   "rates": {
     "USD": {
       "current": {
+        "value": 1333.0,
+        "source": "하나은행",
+        "rateType": "매매기준율",
+        "referenceDate": "2026-12-30",
+        "announcementNumber": 339,
+        "announcementTime": "15:30:20",
+        "updatedAt": "2026-12-30T15:35:27+09:00",
+        "currency": "USD",
+        "baseUnits": 1,
+        "selectionPolicy": "first-at-or-after-15:30"
+      },
+      "previous": {
         "value": 1330.3,
         "source": "하나은행",
         "rateType": "매매기준율",
@@ -10,18 +22,6 @@
         "announcementNumber": 346,
         "announcementTime": "15:30:20",
         "updatedAt": "2026-12-29T15:35:21+09:00",
-        "currency": "USD",
-        "baseUnits": 1,
-        "selectionPolicy": "first-at-or-after-15:30"
-      },
-      "previous": {
-        "value": 1335.8,
-        "source": "하나은행",
-        "rateType": "매매기준율",
-        "referenceDate": "2026-12-28",
-        "announcementNumber": 306,
-        "announcementTime": "15:31:34",
-        "updatedAt": "2026-12-28T15:35:00+09:00",
         "currency": "USD",
         "baseUnits": 1,
         "selectionPolicy": "first-at-or-after-15:30"
@@ -55,6 +55,18 @@
     },
     "EUR": {
       "current": {
+        "value": 1416.71,
+        "source": "하나은행",
+        "rateType": "매매기준율",
+        "referenceDate": "2026-12-30",
+        "announcementNumber": 339,
+        "announcementTime": "15:30:20",
+        "updatedAt": "2026-12-30T15:35:29+09:00",
+        "currency": "EUR",
+        "baseUnits": 1,
+        "selectionPolicy": "first-at-or-after-15:30"
+      },
+      "previous": {
         "value": 1419.03,
         "source": "하나은행",
         "rateType": "매매기준율",
@@ -62,18 +74,6 @@
         "announcementNumber": 346,
         "announcementTime": "15:30:20",
         "updatedAt": "2026-12-29T15:35:23+09:00",
-        "currency": "EUR",
-        "baseUnits": 1,
-        "selectionPolicy": "first-at-or-after-15:30"
-      },
-      "previous": {
-        "value": 1428.17,
-        "source": "하나은행",
-        "rateType": "매매기준율",
-        "referenceDate": "2026-12-28",
-        "announcementNumber": 306,
-        "announcementTime": "15:31:34",
-        "updatedAt": "2026-12-28T15:35:07+09:00",
         "currency": "EUR",
         "baseUnits": 1,
         "selectionPolicy": "first-at-or-after-15:30"
@@ -107,6 +107,18 @@
     },
     "CNY": {
       "current": {
+        "value": 200.05,
+        "source": "하나은행",
+        "rateType": "매매기준율",
+        "referenceDate": "2026-12-30",
+        "announcementNumber": 339,
+        "announcementTime": "15:30:20",
+        "updatedAt": "2026-12-30T15:35:31+09:00",
+        "currency": "CNY",
+        "baseUnits": 1,
+        "selectionPolicy": "first-at-or-after-15:30"
+      },
+      "previous": {
         "value": 199.31,
         "source": "하나은행",
         "rateType": "매매기준율",
@@ -114,18 +126,6 @@
         "announcementNumber": 346,
         "announcementTime": "15:30:20",
         "updatedAt": "2026-12-29T15:35:26+09:00",
-        "currency": "CNY",
-        "baseUnits": 1,
-        "selectionPolicy": "first-at-or-after-15:30"
-      },
-      "previous": {
-        "value": 199.77,
-        "source": "하나은행",
-        "rateType": "매매기준율",
-        "referenceDate": "2026-12-28",
-        "announcementNumber": 306,
-        "announcementTime": "15:31:34",
-        "updatedAt": "2026-12-28T15:35:15+09:00",
         "currency": "CNY",
         "baseUnits": 1,
         "selectionPolicy": "first-at-or-after-15:30"
@@ -159,6 +159,18 @@
     },
     "JPY": {
       "current": {
+        "value": 820.41,
+        "source": "하나은행",
+        "rateType": "매매기준율",
+        "referenceDate": "2026-12-30",
+        "announcementNumber": 339,
+        "announcementTime": "15:30:20",
+        "updatedAt": "2026-12-30T15:35:33+09:00",
+        "currency": "JPY",
+        "baseUnits": 100,
+        "selectionPolicy": "first-at-or-after-15:30"
+      },
+      "previous": {
         "value": 817.24,
         "source": "하나은행",
         "rateType": "매매기준율",
@@ -166,18 +178,6 @@
         "announcementNumber": 346,
         "announcementTime": "15:30:20",
         "updatedAt": "2026-12-29T15:35:28+09:00",
-        "currency": "JPY",
-        "baseUnits": 100,
-        "selectionPolicy": "first-at-or-after-15:30"
-      },
-      "previous": {
-        "value": 822.28,
-        "source": "하나은행",
-        "rateType": "매매기준율",
-        "referenceDate": "2026-12-28",
-        "announcementNumber": 306,
-        "announcementTime": "15:31:34",
-        "updatedAt": "2026-12-28T15:35:21+09:00",
         "currency": "JPY",
         "baseUnits": 100,
         "selectionPolicy": "first-at-or-after-15:30"
