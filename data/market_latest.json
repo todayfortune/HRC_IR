@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "status": "success",
-  "updatedAt": "2026-12-31T15:36:18+09:00",
-  "updated_at": "2026-12-31T15:36:18+09:00",
+  "updatedAt": "2027-01-01T00:05:55+09:00",
+  "updated_at": "2027-01-01T00:05:55+09:00",
   "market_status": "KIS 업데이트 완료",
   "indicators": [
     {
@@ -58,48 +58,48 @@
     {
       "group": "미국",
       "name": "S&P500",
-      "previous": 7393.4,
-      "current": 7331.44,
+      "previous": 7331.44,
+      "current": 7297.21,
       "market_cap": null,
-      "change": -61.96,
-      "change_rate": -0.838045,
+      "change": -34.23,
+      "change_rate": -0.466893,
       "turnover": null,
       "foreign": null,
       "institution": null,
       "personal": null,
-      "tradingDate": "2026-12-30",
-      "previousTradingDate": "2026-12-29",
+      "tradingDate": "2026-12-31",
+      "previousTradingDate": "2026-12-30",
       "unit": {
         "turnover": "억원",
         "flow": "억원"
       },
-      "monthChange": -13.29,
-      "monthRate": -0.180946,
-      "yearChange": 485.94,
-      "yearRate": 7.098678
+      "monthChange": -47.52,
+      "monthRate": -0.646995,
+      "yearChange": 451.71,
+      "yearRate": 6.598641
     },
     {
       "group": "미국",
       "name": "NASDAQ",
-      "previous": 24936.33,
-      "current": 24729.82,
+      "previous": 24729.82,
+      "current": 24586.77,
       "market_cap": null,
-      "change": -206.51,
-      "change_rate": -0.828149,
+      "change": -143.05,
+      "change_rate": -0.578451,
       "turnover": null,
       "foreign": null,
       "institution": null,
       "personal": null,
-      "tradingDate": "2026-12-30",
-      "previousTradingDate": "2026-12-29",
+      "tradingDate": "2026-12-31",
+      "previousTradingDate": "2026-12-30",
       "unit": {
         "turnover": "억원",
         "flow": "억원"
       },
-      "monthChange": 250.61,
-      "monthRate": 1.023767,
-      "yearChange": 1487.83,
-      "yearRate": 6.401474
+      "monthChange": 107.56,
+      "monthRate": 0.439393,
+      "yearChange": 1344.78,
+      "yearRate": 5.785993
     },
     {
       "group": "환율",
