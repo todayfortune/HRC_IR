@@ -1,32 +1,32 @@
 {
-  "updatedAt": "2026-12-31T09:01:26+09:00",
+  "updatedAt": "2026-12-31T15:36:18+09:00",
   "errors": [],
   "prices": {
     "홍콩 Hang Seng": {
-      "current": 22496.08984375,
-      "previous": 22383.55078125,
-      "tradingDate": "2026-12-29",
-      "previousTradingDate": "2026-12-28",
-      "change": 112.5390625,
-      "change_rate": 0.502776,
-      "monthChange": -406.3398438,
-      "monthRate": -1.774222,
-      "yearChange": -3134.4492188,
-      "yearRate": -12.229353,
+      "current": 22773.48046875,
+      "previous": 22723.810546875,
+      "tradingDate": "2026-12-31",
+      "previousTradingDate": "2026-12-30",
+      "change": 49.6699219,
+      "change_rate": 0.218581,
+      "monthChange": -128.9492188,
+      "monthRate": -0.563037,
+      "yearChange": -2857.0585938,
+      "yearRate": -11.147087,
       "currency": "HKD",
       "source": "Yahoo Finance"
     },
     "일본 Nikkei225": {
-      "current": 60755.80859375,
-      "previous": 59947.26953125,
-      "tradingDate": "2026-12-29",
-      "previousTradingDate": "2026-12-28",
-      "change": 808.5390625,
-      "change_rate": 1.34875,
-      "monthChange": 685.0585938,
-      "monthRate": 1.14042,
-      "yearChange": 10416.328125,
-      "yearRate": 20.692165,
+      "current": 61060.4609375,
+      "previous": 60755.80859375,
+      "tradingDate": "2026-12-30",
+      "previousTradingDate": "2026-12-29",
+      "change": 304.6523438,
+      "change_rate": 0.501437,
+      "monthChange": 989.7109375,
+      "monthRate": 1.647575,
+      "yearChange": 10720.9804688,
+      "yearRate": 21.29736,
       "currency": "JPY",
       "source": "Yahoo Finance"
     },
@@ -131,7 +131,7 @@
       "count": 1841
     },
     "S&P500": {
-      "value": 66902000000000,
+      "value": 66906000000000,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Slickcharts",
@@ -144,7 +144,7 @@
       "source": "Nasdaq · 지수×제수"
     },
     "홍콩 Hang Seng": {
-      "value": 41566400000000,
+      "value": 41709050000000,
       "currency": "HKD",
       "date": "2026-12-31",
       "source": "AASTOCKS",
@@ -195,12 +195,12 @@
   },
   "rates": {
     "SOFR (6M)": {
-      "current": 4.54085,
-      "previous": 4.54194,
-      "tradingDate": "2026-12-29",
-      "previousTradingDate": "2026-12-28",
-      "change": -0.00109,
-      "change_rate": -0.023999,
+      "current": 4.55607,
+      "previous": 4.54085,
+      "tradingDate": "2026-12-30",
+      "previousTradingDate": "2026-12-29",
+      "change": 0.01522,
+      "change_rate": 0.33518,
       "source": "Global-Rates · CME Term",
       "history": {
         "2026-12-24": 4.54216,
@@ -209,7 +209,8 @@
         "2026-12-21": 4.51267,
         "2026-12-18": 4.50412,
         "2026-12-28": 4.54194,
-        "2026-12-29": 4.54085
+        "2026-12-29": 4.54085,
+        "2026-12-30": 4.55607
       }
     },
     "Euribor (6M)": {
