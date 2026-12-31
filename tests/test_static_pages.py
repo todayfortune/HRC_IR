@@ -28,7 +28,9 @@ class StaticPagesTests(unittest.TestCase):
         import json
         source = (ROOT / "web" / "tables.js").read_text(encoding="utf-8")
         ref = json.loads((ROOT / "web" / "reference.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(ref["stocks"]), 21)
+        self.assertEqual(len(ref["stocks"]), 22)
+        caf = ref["stocks"].index(["글로벌 철도", "CAF", None])
+        self.assertEqual(ref["stocks"][caf-1], ["글로벌 철도", "CRRC (상하이 A)", None])
         self.assertEqual(len(ref["indices"]), 6)
         self.assertEqual(len(ref["rates"]), 3)
         self.assertTrue(all(len(r)==3 for r in ref["stocks"]))

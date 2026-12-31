@@ -18,6 +18,7 @@ GLOBAL = {
     "BAE Systems": ("BA.L", "quote/lon/BA", "GBp", "GBP"),
     "Alstom": ("ALO.PA", "quote/epa/ALO", "EUR", "EUR"),
     "Stadler": ("SRAIL.SW", "quote/swx/SRAIL", "CHF", "CHF"),
+    "CRRC (상하이 A)": ("601766.SS", "quote/sha/601766", "CNY", "CNY"),
     "CAF": ("CAF.MC", "quote/bme/CAF", "EUR", "EUR"),
 }
 SOFR = "https://www.global-rates.com/en/interest-rates/cme-term-sofr/3/term-sofr-interest-6-months/"

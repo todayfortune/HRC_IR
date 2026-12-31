@@ -113,6 +113,20 @@
       "yearRate": 26.485565,
       "currency": "EUR",
       "source": "Yahoo Finance"
+    },
+    "CRRC (상하이 A)": {
+      "current": 7.059999942779541,
+      "previous": 7.0,
+      "tradingDate": "2026-12-31",
+      "previousTradingDate": "2026-12-30",
+      "change": 0.0599999,
+      "change_rate": 0.857142,
+      "monthChange": 0.4299998,
+      "monthRate": 6.485668,
+      "yearChange": 0.2399998,
+      "yearRate": 3.519058,
+      "currency": "CNY",
+      "source": "Yahoo Finance"
     }
   },
   "caps": {
@@ -190,6 +204,12 @@
       "value": 2540000000,
       "currency": "EUR",
       "date": "2026-12-30",
+      "source": "Stock Analysis"
+    },
+    "CRRC (상하이 A)": {
+      "value": 194340000000,
+      "currency": "CNY",
+      "date": "2026-12-31",
       "source": "Stock Analysis"
     }
   },

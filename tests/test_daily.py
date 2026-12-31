@@ -6,6 +6,10 @@ from app.services.market.service import other_net_amount
 
 
 class DailyTests(unittest.TestCase):
+    def test_crrc_shanghai_a_share(self):
+        self.assertEqual(daily.GLOBAL["CRRC (상하이 A)"],
+                         ("601766.SS", "quote/sha/601766", "CNY", "CNY"))
+
     @patch.object(daily, "_listing_page_set")
     def test_incomplete_market_list_deduplicates_codes(self, fetch):
         day = "2026-12-28"
@@ -56,5 +60,5 @@ class DailyTests(unittest.TestCase):
             result = daily.update(old)
         self.assertIn("rates/SOFR (6M)",result["errors"])
         self.assertEqual(result["rates"],old["rates"])
-        self.assertEqual(len(result["prices"]),8)
-        self.assertEqual(len(result["caps"]),12)
+        self.assertEqual(len(result["prices"]),9)
+        self.assertEqual(len(result["caps"]),13)
