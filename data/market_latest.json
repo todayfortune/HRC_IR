@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
   "status": "success",
-  "updatedAt": "2027-01-01T00:05:55+09:00",
-  "updated_at": "2027-01-01T00:05:55+09:00",
+  "updatedAt": "2027-01-01T09:01:31+09:00",
+  "updated_at": "2027-01-01T09:01:31+09:00",
   "market_status": "KIS 업데이트 완료",
   "indicators": [
     {
@@ -59,10 +59,10 @@
       "group": "미국",
       "name": "S&P500",
       "previous": 7331.44,
-      "current": 7297.21,
+      "current": 7265.61,
       "market_cap": null,
-      "change": -34.23,
-      "change_rate": -0.466893,
+      "change": -65.83,
+      "change_rate": -0.897914,
       "turnover": null,
       "foreign": null,
       "institution": null,
@@ -73,19 +73,19 @@
         "turnover": "억원",
         "flow": "억원"
       },
-      "monthChange": -47.52,
-      "monthRate": -0.646995,
-      "yearChange": 451.71,
-      "yearRate": 6.598641
+      "monthChange": -79.12,
+      "monthRate": -1.077235,
+      "yearChange": 420.11,
+      "yearRate": 6.137024
     },
     {
       "group": "미국",
       "name": "NASDAQ",
       "previous": 24729.82,
-      "current": 24586.77,
+      "current": 24493.17,
       "market_cap": null,
-      "change": -143.05,
-      "change_rate": -0.578451,
+      "change": -236.65,
+      "change_rate": -0.956942,
       "turnover": null,
       "foreign": null,
       "institution": null,
@@ -96,10 +96,10 @@
         "turnover": "억원",
         "flow": "억원"
       },
-      "monthChange": 107.56,
-      "monthRate": 0.439393,
-      "yearChange": 1344.78,
-      "yearRate": 5.785993
+      "monthChange": 13.96,
+      "monthRate": 0.057028,
+      "yearChange": 1251.18,
+      "yearRate": 5.383274
     },
     {
       "group": "환율",

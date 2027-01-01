@@ -1,6 +1,11 @@
 {
-  "updatedAt": "2027-01-01T00:05:56+09:00",
-  "errors": [],
+  "updatedAt": "2027-01-01T09:01:31+09:00",
+  "errors": [
+    "prices/홍콩 Hang Seng",
+    "prices/BAE Systems",
+    "prices/Alstom",
+    "prices/CAF"
+  ],
   "prices": {
     "홍콩 Hang Seng": {
       "current": 22773.48046875,
@@ -31,16 +36,16 @@
       "source": "Yahoo Finance"
     },
     "제너럴다이내믹스": {
-      "current": 380.3599853515625,
+      "current": 380.80999755859375,
       "previous": 382.8599853515625,
       "tradingDate": "2026-12-31",
       "previousTradingDate": "2026-12-30",
-      "change": -2.5,
-      "change_rate": -0.65298,
-      "monthChange": 17.2799988,
-      "monthRate": 4.759282,
-      "yearChange": 43.6999817,
-      "yearRate": 12.980449,
+      "change": -2.0499878,
+      "change_rate": -0.535441,
+      "monthChange": 17.730011,
+      "monthRate": 4.883225,
+      "yearChange": 44.1499939,
+      "yearRate": 13.114119,
       "currency": "USD",
       "source": "Yahoo Finance"
     },
@@ -145,14 +150,14 @@
       "count": 1841
     },
     "S&P500": {
-      "value": 66624000000000,
+      "value": 66231000000000,
       "currency": "USD",
       "date": "2027-01-01",
       "source": "Slickcharts",
       "retrieved": true
     },
     "NASDAQ": {
-      "value": 43988061804170,
+      "value": 43825504361778,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Nasdaq · 지수×제수"
@@ -171,7 +176,7 @@
       "source": "Nikkei"
     },
     "제너럴다이내믹스": {
-      "value": 102600000000,
+      "value": 102750000000,
       "currency": "USD",
       "date": "2026-12-31",
       "source": "Stock Analysis"
