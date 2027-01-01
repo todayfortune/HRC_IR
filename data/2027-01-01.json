@@ -4,7 +4,7 @@
   "updatedAt": "2027-01-01T00:05:55+09:00",
   "updated_at": "2027-01-01T00:05:55+09:00",
   "market_status": "KIS 업데이트 완료",
-  "telegram_status": "Telegram 확인 2027-01-01 15:30 KST · 당일 원문 0건",
+  "telegram_status": "Telegram 확인 2027-01-01 16:00 KST · 당일 원문 0건",
   "indicators": [
     {
       "group": "국내",
@@ -614,5 +614,5 @@
     "closing": [],
     "stock_news": []
   },
-  "saved_at": "2027-01-01T15:30:35+09:00"
+  "saved_at": "2027-01-01T16:00:34+09:00"
 }
