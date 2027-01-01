@@ -1,11 +1,6 @@
 {
-  "updatedAt": "2027-01-01T09:01:31+09:00",
-  "errors": [
-    "prices/홍콩 Hang Seng",
-    "prices/BAE Systems",
-    "prices/Alstom",
-    "prices/CAF"
-  ],
+  "updatedAt": "2027-01-02T00:37:42+09:00",
+  "errors": [],
   "prices": {
     "홍콩 Hang Seng": {
       "current": 22773.48046875,
@@ -150,9 +145,9 @@
       "count": 1841
     },
     "S&P500": {
-      "value": 66231000000000,
+      "value": 66319000000000,
       "currency": "USD",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "source": "Slickcharts",
       "retrieved": true
     },
@@ -220,12 +215,12 @@
   },
   "rates": {
     "SOFR (6M)": {
-      "current": 4.55607,
-      "previous": 4.54085,
-      "tradingDate": "2026-12-30",
-      "previousTradingDate": "2026-12-29",
-      "change": 0.01522,
-      "change_rate": 0.33518,
+      "current": 4.5499,
+      "previous": 4.55607,
+      "tradingDate": "2026-12-31",
+      "previousTradingDate": "2026-12-30",
+      "change": -0.00617,
+      "change_rate": -0.135424,
       "source": "Global-Rates · CME Term",
       "history": {
         "2026-12-24": 4.54216,
@@ -235,16 +230,17 @@
         "2026-12-18": 4.50412,
         "2026-12-28": 4.54194,
         "2026-12-29": 4.54085,
-        "2026-12-30": 4.55607
+        "2026-12-30": 4.55607,
+        "2026-12-31": 4.5499
       }
     },
     "Euribor (6M)": {
-      "current": 3.185,
-      "previous": 3.162,
-      "tradingDate": "2026-12-30",
-      "previousTradingDate": "2026-12-29",
-      "change": 0.023,
-      "change_rate": 0.727388,
+      "current": 3.183,
+      "previous": 3.185,
+      "tradingDate": "2026-12-31",
+      "previousTradingDate": "2026-12-30",
+      "change": -0.002,
+      "change_rate": -0.062794,
       "source": "Euribor-rates.eu",
       "history": {
         "2026-12-24": 3.17,
@@ -259,7 +255,8 @@
         "2026-12-11": 3.131,
         "2026-12-28": 3.181,
         "2026-12-29": 3.162,
-        "2026-12-30": 3.185
+        "2026-12-30": 3.185,
+        "2026-12-31": 3.183
       }
     },
     "AA 회사채 (3M)": {
