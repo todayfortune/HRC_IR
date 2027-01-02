@@ -4,7 +4,7 @@
   "updatedAt": "2027-01-02T00:37:41+09:00",
   "updated_at": "2027-01-02T00:37:41+09:00",
   "market_status": "KIS 업데이트 완료",
-  "telegram_status": "Telegram 확인 2027-01-02 12:00 KST · 당일 원문 0건",
+  "telegram_status": "Telegram 확인 2027-01-02 15:30 KST · 당일 원문 1건",
   "indicators": [
     {
       "group": "국내",
@@ -605,14 +605,48 @@
   "telegram": {
     "현대로템": [],
     "방산": [],
-    "반도체": [],
-    "미국증시": [],
+    "반도체": [
+      {
+        "date": "2027-01-02T14:20+09:00",
+        "channel": "대신증권",
+        "text": "…https://app.hyperliquid.xyz/trade/xyz:SAMSUNG\n\n삼성전자 1시간 차트입니다. \n\nhttps://app.hyperliquid.xyz/trade/xyz:SKHYNIX\n\nSK하이닉스 1시간 차트입니다. \n\n3월 이후 지금까지 지속되어 온 이슈다보니까 충격 강도는 이전보다 크지 않습니다.…",
+        "link": "https://t.me/DAISHINSTRATEGY/6525"
+      }
+    ],
+    "미국증시": [
+      {
+        "date": "2027-01-02T14:20+09:00",
+        "channel": "대신증권",
+        "text": "…다. \n\nhttps://app.hyperliquid.xyz/trade/xyz:SP500\n\nS&P500 1시간 차트입나더, \n\nhttps://app.hyperliquid.xyz/trade/xyz:KR200\n\nKOSPI 200 1시간 차트입니다. \n\nhttps://app.hyperliquid.xyz/trade/xyz:SAMSUNG\n\n삼성전자 1시간 차트입니다.…",
+        "link": "https://t.me/DAISHINSTRATEGY/6525"
+      }
+    ],
     "국내증시": [],
-    "환율": []
+    "환율": [
+      {
+        "date": "2027-01-02T14:20+09:00",
+        "channel": "대신증권",
+        "text": "…이후 지금까지 지속되어 온 이슈다보니까 충격 강도는 이전보다 크지 않습니다. \n\n다만, 금리 레벨이 아슬아슬해서 현 수준에서 유가 급등세 진정 여부가 중요한 시점입니다. \n\n자세한 내용은 1월 4일자 자료를 통해 말씀드리겠습니다.",
+        "link": "https://t.me/DAISHINSTRATEGY/6525"
+      }
+    ]
   },
   "telegram_feed": {
     "closing": [],
-    "stock_news": []
+    "stock_news": [
+      {
+        "channel": "DAISHINSTRATEGY",
+        "message_id": 6525,
+        "source": "대신증권",
+        "date": "2027-01-02T14:20+09:00",
+        "excerpt": "미국의 이란 공습으로 인해 많이들 불안하실 것 같습니다. \n자세한 내용은 1월 4일 월요일자 1월 전망 자료에 자세히 말씀드리겠습니다. \n그 전에 베팅사이트기는 하지만, 쉬는 동안 도움이 되실 만한 사이트를 소개시켜드리겠습니다. \n\nhttps://app.hyperliquid.xyz/trade/xyz:WTIOIL\n\nWTI 1시간 차트입니다. \n\nhttps://app.hyperliquid.xyz/trade/xyz:BRENTOIL\n\n브렌트유 1시간 차트입니다. \n\nhttps://app.hyperliquid.xyz/trade/xyz:SP500\n\nS&P500 1시간 차트입나더, \n\nhttps://app.hyperliquid.xyz/trade/xyz:KR200\n\nKOSPI 200 1시간 차트입니다. \n\nhttps://app.hyperliquid.xyz/trade/xyz:SAMSUNG\n\n삼성전자 1시간 차트입니다. \n\nhttps://app.hyperliquid.xyz/trade/xyz:SKHYNIX\n\nSK하이닉스 1시간 차트입니다. \n\n3월 이후 지금까지 지속되어 온 이슈다보니까 충격 강도는 이전보다 크지 않습니다. \n\n다만, 금리 레벨이 아슬아슬해서 현 수준에서 유가 급등세 진정 여부가 중요한 시점입니다. \n\n자세한 내용은 1월 4일자 자료를 통해 말씀드리겠습니다.",
+        "link": "https://t.me/DAISHINSTRATEGY/6525",
+        "stocks": [
+          "삼성전자",
+          "SK하이닉스"
+        ]
+      }
+    ]
   },
-  "saved_at": "2027-01-02T12:00:34+09:00"
+  "saved_at": "2027-01-02T15:30:32+09:00"
 }
